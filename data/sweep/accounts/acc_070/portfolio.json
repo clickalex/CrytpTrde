@@ -1,10 +1,17 @@
 {
-  "cash_inr": 8032.2096158992235,
+  "cash_inr": 6425.855442750499,
   "realized_pnl": -1546.6968511284108,
-  "total_trades": 56,
+  "total_trades": 57,
   "sell_count": 28,
   "gross_gains": 111.91,
   "gross_losses": -1658.6,
   "total_tds": 421.09,
-  "holdings": {}
+  "holdings": {
+    "BIOINR": {
+      "qty": 1066.1,
+      "avg_cost": 1.5067575022499997,
+      "invested": 1606.3541731487246,
+      "last_buy_at": "2026-11-28T20:24:51+00:00"
+    }
+  }
 }

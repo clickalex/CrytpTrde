@@ -1,18 +1,12 @@
 {
-  "cash_inr": 580.56336806996,
-  "realized_pnl": -2469.957574723974,
-  "total_trades": 237,
-  "sell_count": 117,
+  "cash_inr": 505.4842344054623,
+  "realized_pnl": -2641.2246486497493,
+  "total_trades": 240,
+  "sell_count": 118,
   "gross_gains": 5409.04,
-  "gross_losses": -7879.0,
-  "total_tds": 2194.55,
+  "gross_losses": -8050.27,
+  "total_tds": 2220.61,
   "holdings": {
-    "PYTHINR": {
-      "qty": 543.1,
-      "avg_cost": 5.10815330025,
-      "invested": 2774.238057365775,
-      "last_buy_at": "2026-11-25T02:41:43+00:00"
-    },
     "GASINR": {
       "qty": 11.5315,
       "avg_cost": 96.25321155449998,
@@ -24,6 +18,18 @@
       "avg_cost": 8.450661219,
       "invested": 870.75613200576,
       "last_buy_at": "2026-11-28T03:00:07+00:00"
+    },
+    "CHRINR": {
+      "qty": 1394.0,
+      "avg_cost": 1.35853542825,
+      "invested": 1893.7983869805,
+      "last_buy_at": "2026-11-28T20:26:06+00:00"
+    },
+    "BOMEINR": {
+      "qty": 15778.0,
+      "avg_cost": 0.04805399699099999,
+      "invested": 758.1959645239979,
+      "last_buy_at": "2026-11-28T20:26:06+00:00"
     }
   }
 }
