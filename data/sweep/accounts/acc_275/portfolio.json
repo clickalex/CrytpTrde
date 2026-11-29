@@ -1,18 +1,12 @@
 {
-  "cash_inr": 1430.5833390651987,
-  "realized_pnl": -3215.0719771517092,
-  "total_trades": 757,
-  "sell_count": 376,
+  "cash_inr": 1408.9683317970985,
+  "realized_pnl": -3264.371478361709,
+  "total_trades": 761,
+  "sell_count": 378,
   "gross_gains": 5490.65,
-  "gross_losses": -8705.73,
-  "total_tds": 2334.53,
+  "gross_losses": -8755.03,
+  "total_tds": 2346.56,
   "holdings": {
-    "TRXINR": {
-      "qty": 19.4,
-      "avg_cost": 31.938852445499997,
-      "invested": 619.6137374426999,
-      "last_buy_at": "2026-11-25T23:05:16+00:00"
-    },
     "BTCINR": {
       "qty": 9e-05,
       "avg_cost": 6440049.31595025,
@@ -25,17 +19,23 @@
       "invested": 575.8652912512499,
       "last_buy_at": "2026-11-27T10:08:51+00:00"
     },
-    "FILINR": {
-      "qty": 11.34,
-      "avg_cost": 55.693442805,
-      "invested": 631.5636414086999,
-      "last_buy_at": "2026-11-28T03:07:23+00:00"
-    },
     "DOTINR": {
       "qty": 8.934,
       "avg_cost": 68.624817261,
       "invested": 613.094117409774,
       "last_buy_at": "2026-11-28T12:15:47+00:00"
+    },
+    "RENDERINR": {
+      "qty": 4.35,
+      "avg_cost": 139.83951481500003,
+      "invested": 608.30188944525,
+      "last_buy_at": "2026-11-29T01:32:58+00:00"
+    },
+    "ADAINR": {
+      "qty": 39.5,
+      "avg_cost": 15.2698781235,
+      "invested": 603.16018587825,
+      "last_buy_at": "2026-11-29T01:32:58+00:00"
     }
   }
 }

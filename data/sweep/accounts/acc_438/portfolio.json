@@ -1,23 +1,23 @@
 {
-  "cash_inr": 2040.0161374583868,
-  "realized_pnl": -4428.11461545566,
-  "total_trades": 880,
-  "sell_count": 439,
+  "cash_inr": 2060.9113136981855,
+  "realized_pnl": -4439.187684452423,
+  "total_trades": 882,
+  "sell_count": 440,
   "gross_gains": 3554.43,
-  "gross_losses": -7982.55,
-  "total_tds": 2476.54,
+  "gross_losses": -7993.62,
+  "total_tds": 2481.89,
   "holdings": {
-    "BONKINR": {
-      "qty": 2487770.0,
-      "avg_cost": 0.00021922845945000001,
-      "invested": 545.3899845659265,
-      "last_buy_at": "2026-11-22T00:11:37+00:00"
-    },
     "PUMPINR": {
       "qty": 1918.0,
       "avg_cost": 0.26589838275,
       "invested": 509.99309811449996,
       "last_buy_at": "2026-11-28T20:29:59+00:00"
+    },
+    "GASINR": {
+      "qty": 5.2,
+      "avg_cost": 97.70638878,
+      "invested": 508.073221656,
+      "last_buy_at": "2026-11-29T01:36:44+00:00"
     }
   }
 }

@@ -1,23 +1,29 @@
 {
-  "cash_inr": 2620.6316876275323,
-  "realized_pnl": -4308.209803530998,
-  "total_trades": 184,
-  "sell_count": 91,
+  "cash_inr": 1716.0110146331829,
+  "realized_pnl": -4320.964830713949,
+  "total_trades": 187,
+  "sell_count": 92,
   "gross_gains": 624.26,
-  "gross_losses": -4932.5,
-  "total_tds": 1462.5,
+  "gross_losses": -4945.26,
+  "total_tds": 1471.41,
   "holdings": {
-    "TRUMPINR": {
-      "qty": 11.31,
-      "avg_cost": 79.81958985,
-      "invested": 902.7595612035001,
-      "last_buy_at": "2026-11-28T12:08:50+00:00"
-    },
     "DOTINR": {
       "qty": 10.5332,
       "avg_cost": 67.016407458,
       "invested": 705.8972230366056,
       "last_buy_at": "2026-11-28T20:25:35+00:00"
+    },
+    "BIOINR": {
+      "qty": 701.6,
+      "avg_cost": 1.4972432474999997,
+      "invested": 1050.4658624459998,
+      "last_buy_at": "2026-11-29T01:29:28+00:00"
+    },
+    "ALTINR": {
+      "qty": 1652.0,
+      "avg_cost": 0.44506682219999993,
+      "invested": 735.2503902743999,
+      "last_buy_at": "2026-11-29T01:29:28+00:00"
     }
   }
 }
