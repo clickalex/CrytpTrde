@@ -1,18 +1,12 @@
 {
-  "cash_inr": 1408.9683317970985,
-  "realized_pnl": -3264.371478361709,
-  "total_trades": 761,
-  "sell_count": 378,
+  "cash_inr": 1390.8328408387783,
+  "realized_pnl": -3280.791670795727,
+  "total_trades": 763,
+  "sell_count": 379,
   "gross_gains": 5490.65,
-  "gross_losses": -8755.03,
-  "total_tds": 2346.56,
+  "gross_losses": -8771.45,
+  "total_tds": 2352.2,
   "holdings": {
-    "BTCINR": {
-      "qty": 9e-05,
-      "avg_cost": 6440049.31595025,
-      "invested": 579.6044384355225,
-      "last_buy_at": "2026-11-26T05:39:14+00:00"
-    },
     "SOLINR": {
       "qty": 0.075,
       "avg_cost": 7678.203883349999,
@@ -36,6 +30,12 @@
       "avg_cost": 15.2698781235,
       "invested": 603.16018587825,
       "last_buy_at": "2026-11-29T01:32:58+00:00"
+    },
+    "ETHINR": {
+      "qty": 0.0033,
+      "avg_cost": 174449.16879389994,
+      "invested": 575.6822570198698,
+      "last_buy_at": "2026-11-29T18:28:44+00:00"
     }
   }
 }

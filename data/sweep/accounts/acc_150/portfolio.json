@@ -1,29 +1,17 @@
 {
-  "cash_inr": 2238.410293576042,
-  "realized_pnl": -2422.741700884673,
-  "total_trades": 245,
-  "sell_count": 120,
+  "cash_inr": 3417.391672856027,
+  "realized_pnl": -2483.83175113387,
+  "total_trades": 248,
+  "sell_count": 122,
   "gross_gains": 1637.58,
-  "gross_losses": -4060.37,
-  "total_tds": 1330.66,
+  "gross_losses": -4121.46,
+  "total_tds": 1348.7,
   "holdings": {
-    "GASINR": {
-      "qty": 10.6373,
-      "avg_cost": 96.25321155449998,
-      "invested": 1023.8742872686827,
-      "last_buy_at": "2026-11-25T02:41:35+00:00"
-    },
     "RIFINR": {
       "qty": 301.0,
       "avg_cost": 3.4812157380000004,
       "invested": 1047.8459371380002,
       "last_buy_at": "2026-11-28T02:59:31+00:00"
-    },
-    "TRUMPINR": {
-      "qty": 10.519,
-      "avg_cost": 79.81958985,
-      "invested": 839.6222656321501,
-      "last_buy_at": "2026-11-28T12:10:01+00:00"
     },
     "DOTINR": {
       "qty": 8.0184,
@@ -36,6 +24,12 @@
       "avg_cost": 1.4972432475000002,
       "invested": 559.51980159075,
       "last_buy_at": "2026-11-29T01:30:06+00:00"
+    },
+    "TRBINR": {
+      "qty": 0.435,
+      "avg_cost": 1391.6850948,
+      "invested": 605.383016238,
+      "last_buy_at": "2026-11-29T18:16:12+00:00"
     }
   }
 }

@@ -1,18 +1,12 @@
 {
-  "cash_inr": 2083.7919259112673,
-  "realized_pnl": -3187.021495970922,
-  "total_trades": 568,
-  "sell_count": 281,
+  "cash_inr": 2078.603337468091,
+  "realized_pnl": -3195.036207704778,
+  "total_trades": 570,
+  "sell_count": 282,
   "gross_gains": 4029.28,
-  "gross_losses": -7216.25,
-  "total_tds": 1600.24,
+  "gross_losses": -7224.26,
+  "total_tds": 1605.44,
   "holdings": {
-    "BOMEINR": {
-      "qty": 10848.0,
-      "avg_cost": 0.048642879284999996,
-      "invested": 527.67795448368,
-      "last_buy_at": "2026-11-22T03:55:44+00:00"
-    },
     "BRISEINR": {
       "qty": 555198503.0,
       "avg_cost": 9.514254750000001e-07,
@@ -42,6 +36,12 @@
       "avg_cost": 15.208786593000001,
       "invested": 520.1405014806,
       "last_buy_at": "2026-11-29T01:35:13+00:00"
+    },
+    "TOKENINR": {
+      "qty": 4386.0645,
+      "avg_cost": 0.11847750915000001,
+      "invested": 519.6499969312403,
+      "last_buy_at": "2026-11-29T18:38:42+00:00"
     }
   }
 }

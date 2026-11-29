@@ -1,18 +1,12 @@
 {
-  "cash_inr": 1336.261629406844,
-  "realized_pnl": -2771.209379046318,
-  "total_trades": 516,
-  "sell_count": 254,
-  "gross_gains": 5222.83,
+  "cash_inr": 1317.7543531291037,
+  "realized_pnl": -2766.0609985973815,
+  "total_trades": 518,
+  "sell_count": 255,
+  "gross_gains": 5227.98,
   "gross_losses": -7994.05,
-  "total_tds": 1695.66,
+  "total_tds": 1701.16,
   "holdings": {
-    "PEPEINR": {
-      "qty": 1508483.0,
-      "avg_cost": 0.00036064033005000004,
-      "invested": 544.0198069948142,
-      "last_buy_at": "2026-11-22T04:04:14+00:00"
-    },
     "SHIBINR": {
       "qty": 1374862.0,
       "avg_cost": 0.00037976898960000004,
@@ -54,6 +48,12 @@
       "avg_cost": 0.012228321104999999,
       "invested": 572.67673398936,
       "last_buy_at": "2026-11-29T01:37:35+00:00"
+    },
+    "GASINR": {
+      "qty": 5.7,
+      "avg_cost": 98.62776924,
+      "invested": 562.1782846680001,
+      "last_buy_at": "2026-11-29T18:48:41+00:00"
     }
   }
 }
