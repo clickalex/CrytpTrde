@@ -1,11 +1,11 @@
 {
-  "cash_inr": 1504.377081400851,
-  "realized_pnl": -5015.445513028156,
-  "total_trades": 568,
-  "sell_count": 283,
+  "cash_inr": 885.9472543198012,
+  "realized_pnl": -5036.930973093556,
+  "total_trades": 571,
+  "sell_count": 284,
   "gross_gains": 2183.38,
-  "gross_losses": -7198.83,
-  "total_tds": 2234.79,
+  "gross_losses": -7220.32,
+  "total_tds": 2240.54,
   "holdings": {
     "ETHINR": {
       "qty": 0.0037,
@@ -13,11 +13,17 @@
       "invested": 649.8137246300699,
       "last_buy_at": "2026-11-25T02:42:44+00:00"
     },
-    "TRBINR": {
-      "qty": 0.428,
-      "avg_cost": 1391.6850947999997,
-      "invested": 595.6412205743999,
-      "last_buy_at": "2026-11-29T18:24:00+00:00"
+    "LINKINR": {
+      "qty": 0.62,
+      "avg_cost": 962.1215003399999,
+      "invested": 596.5153302107999,
+      "last_buy_at": "2026-11-30T00:53:33+00:00"
+    },
+    "ARBINR": {
+      "qty": 51.1,
+      "avg_cost": 11.552308267499997,
+      "invested": 590.3229524692499,
+      "last_buy_at": "2026-11-30T00:53:33+00:00"
     }
   }
 }
