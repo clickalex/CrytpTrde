@@ -1,24 +1,12 @@
 {
-  "cash_inr": 791.0681179572023,
-  "realized_pnl": -3287.896469811837,
-  "total_trades": 768,
-  "sell_count": 381,
-  "gross_gains": 5372.82,
-  "gross_losses": -8660.67,
-  "total_tds": 2631.09,
+  "cash_inr": 827.5030142841827,
+  "realized_pnl": -3270.6311698217064,
+  "total_trades": 774,
+  "sell_count": 384,
+  "gross_gains": 5425.62,
+  "gross_losses": -8696.2,
+  "total_tds": 2647.64,
   "holdings": {
-    "TRXINR": {
-      "qty": 16.3,
-      "avg_cost": 32.01396498300001,
-      "invested": 521.8276292229001,
-      "last_buy_at": "2026-11-14T03:37:26+00:00"
-    },
-    "FARTCOININR": {
-      "qty": 67.78,
-      "avg_cost": 8.3374916625,
-      "invested": 565.11518488425,
-      "last_buy_at": "2026-11-25T02:43:07+00:00"
-    },
     "LINKINR": {
       "qty": 0.59,
       "avg_cost": 976.80349767,
@@ -31,17 +19,29 @@
       "invested": 550.010053593,
       "last_buy_at": "2026-11-28T12:14:52+00:00"
     },
-    "PYTHINR": {
-      "qty": 113.3,
-      "avg_cost": 4.8490651209,
-      "invested": 549.39907819797,
-      "last_buy_at": "2026-11-28T20:27:29+00:00"
-    },
     "APEINR": {
       "qty": 71.66,
       "avg_cost": 7.358024173499999,
       "invested": 527.2760122730099,
       "last_buy_at": "2026-11-29T18:26:51+00:00"
+    },
+    "DOGEINR": {
+      "qty": 82.0,
+      "avg_cost": 6.148912619849999,
+      "invested": 504.21083482769995,
+      "last_buy_at": "2026-12-01T12:25:00+00:00"
+    },
+    "ORCAINR": {
+      "qty": 4.17,
+      "avg_cost": 130.65575523,
+      "invested": 544.8344993091,
+      "last_buy_at": "2026-12-01T12:25:00+00:00"
+    },
+    "BIOINR": {
+      "qty": 348.2,
+      "avg_cost": 1.5840733408499998,
+      "invested": 551.57433728397,
+      "last_buy_at": "2026-12-01T12:25:01+00:00"
     }
   }
 }

@@ -1,18 +1,12 @@
 {
-  "cash_inr": 2260.050056602324,
-  "realized_pnl": -4067.866337668263,
-  "total_trades": 701,
-  "sell_count": 349,
-  "gross_gains": 2788.83,
+  "cash_inr": 2242.112098502994,
+  "realized_pnl": -4064.363605727433,
+  "total_trades": 703,
+  "sell_count": 350,
+  "gross_gains": 2792.33,
   "gross_losses": -6856.68,
-  "total_tds": 2063.87,
+  "total_tds": 2069.36,
   "holdings": {
-    "ETHINR": {
-      "qty": 0.0031,
-      "avg_cost": 175662.98739989998,
-      "invested": 544.5552609396899,
-      "last_buy_at": "2026-11-28T03:05:36+00:00"
-    },
     "BTCINR": {
       "qty": 8e-05,
       "avg_cost": 6238757.93075535,
@@ -24,6 +18,12 @@
       "avg_cost": 40.5257177325,
       "invested": 564.5232480137249,
       "last_buy_at": "2026-11-30T23:50:59+00:00"
+    },
+    "USDTINR": {
+      "qty": 5.43,
+      "avg_cost": 103.22465653499998,
+      "invested": 560.5098849850499,
+      "last_buy_at": "2026-12-01T12:24:04+00:00"
     }
   }
 }
