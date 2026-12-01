@@ -1,10 +1,17 @@
 {
-  "cash_inr": 3438.2290821890506,
+  "cash_inr": 1375.355818457771,
   "realized_pnl": -3932.90924216737,
-  "total_trades": 198,
+  "total_trades": 199,
   "sell_count": 99,
   "gross_gains": 3627.28,
   "gross_losses": -7560.19,
   "total_tds": 2628.89,
-  "holdings": {}
+  "holdings": {
+    "POLYXINR": {
+      "qty": 756.8,
+      "avg_cost": 2.7257839108499997,
+      "invested": 2062.8732637312796,
+      "last_buy_at": "2026-11-30T23:41:14+00:00"
+    }
+  }
 }

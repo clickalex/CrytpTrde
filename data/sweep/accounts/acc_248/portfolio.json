@@ -1,22 +1,16 @@
 {
-  "cash_inr": 983.114260194391,
-  "realized_pnl": -4142.786321748079,
-  "total_trades": 546,
-  "sell_count": 271,
-  "gross_gains": 3285.26,
-  "gross_losses": -7428.01,
-  "total_tds": 2154.01,
+  "cash_inr": 986.0750709725921,
+  "realized_pnl": -4151.235923425889,
+  "total_trades": 550,
+  "sell_count": 273,
+  "gross_gains": 3325.56,
+  "gross_losses": -7476.76,
+  "total_tds": 2167.42,
   "holdings": {
     "ARBINR": {
       "qty": 60.1,
       "avg_cost": 11.659468820999999,
       "invested": 700.7340761421,
-      "last_buy_at": "2026-11-28T20:27:21+00:00"
-    },
-    "ONEINR": {
-      "qty": 7202.9,
-      "avg_cost": 0.09614404799999998,
-      "invested": 692.5159633391999,
       "last_buy_at": "2026-11-28T20:27:21+00:00"
     },
     "PENGUINR": {
@@ -25,11 +19,17 @@
       "invested": 671.4892600416,
       "last_buy_at": "2026-11-28T20:27:21+00:00"
     },
-    "TRUMPINR": {
-      "qty": 8.93,
-      "avg_cost": 73.38995664,
-      "invested": 655.3723127952,
-      "last_buy_at": "2026-11-30T00:55:14+00:00"
+    "TRXINR": {
+      "qty": 21.7,
+      "avg_cost": 30.676961815500004,
+      "invested": 665.69007139635,
+      "last_buy_at": "2026-11-30T23:51:10+00:00"
+    },
+    "TOKENINR": {
+      "qty": 5702.8243,
+      "avg_cost": 0.11527270754999999,
+      "invested": 657.3799977429335,
+      "last_buy_at": "2026-11-30T23:51:15+00:00"
     }
   }
 }
