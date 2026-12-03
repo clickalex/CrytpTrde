@@ -1,11 +1,11 @@
 {
-  "cash_inr": 2521.5688572648633,
-  "realized_pnl": -2746.4932427891335,
-  "total_trades": 188,
-  "sell_count": 92,
+  "cash_inr": 1983.179043228561,
+  "realized_pnl": -2892.8084062105736,
+  "total_trades": 193,
+  "sell_count": 94,
   "gross_gains": 2498.99,
-  "gross_losses": -5245.49,
-  "total_tds": 1143.59,
+  "gross_losses": -5391.81,
+  "total_tds": 1159.38,
   "holdings": {
     "ORCAINR": {
       "qty": 8.34,
@@ -19,17 +19,23 @@
       "invested": 854.17727269875,
       "last_buy_at": "2026-11-29T01:29:46+00:00"
     },
-    "POLYXINR": {
-      "qty": 333.6,
-      "avg_cost": 2.7257839108499993,
-      "invested": 909.3215126595599,
-      "last_buy_at": "2026-11-30T23:41:19+00:00"
+    "BTCINR": {
+      "qty": 0.00013,
+      "avg_cost": 5467992.12944985,
+      "invested": 710.8389768284804,
+      "last_buy_at": "2026-12-03T13:47:53+00:00"
     },
-    "CHRINR": {
-      "qty": 583.0,
-      "avg_cost": 1.39739364765,
-      "invested": 814.6804965799499,
-      "last_buy_at": "2026-12-01T12:13:22+00:00"
+    "SOLINR": {
+      "qty": 0.081,
+      "avg_cost": 6660.67937535,
+      "invested": 539.51502940335,
+      "last_buy_at": "2026-12-03T13:47:53+00:00"
+    },
+    "TOKENINR": {
+      "qty": 7843.4065,
+      "avg_cost": 0.10836235409999999,
+      "invested": 849.9299925032416,
+      "last_buy_at": "2026-12-03T13:47:57+00:00"
     }
   }
 }

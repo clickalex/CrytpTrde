@@ -1,23 +1,17 @@
 {
-  "cash_inr": 341.58013060391704,
-  "realized_pnl": -4279.2510722165725,
-  "total_trades": 114,
-  "sell_count": 54,
+  "cash_inr": 167.4076272815114,
+  "realized_pnl": -4583.595047983107,
+  "total_trades": 120,
+  "sell_count": 57,
   "gross_gains": 648.8,
-  "gross_losses": -4928.06,
-  "total_tds": 809.54,
+  "gross_losses": -5232.4,
+  "total_tds": 832.71,
   "holdings": {
     "DOGEINR": {
       "qty": 115.0,
       "avg_cost": 5.8607809259999994,
       "invested": 673.98980649,
       "last_buy_at": "2026-11-21T03:14:38+00:00"
-    },
-    "BTCINR": {
-      "qty": 0.0001,
-      "avg_cost": 6479490.40864125,
-      "invested": 647.949040864125,
-      "last_buy_at": "2026-11-21T18:56:28+00:00"
     },
     "BOMEINR": {
       "qty": 13571.0,
@@ -31,17 +25,23 @@
       "invested": 616.4440885102501,
       "last_buy_at": "2026-11-22T20:25:04+00:00"
     },
-    "BRISEINR": {
-      "qty": 653905634.0,
-      "avg_cost": 9.468185727e-07,
-      "invested": 619.1299990643686,
-      "last_buy_at": "2026-11-28T12:25:47+00:00"
+    "USDTINR": {
+      "qty": 6.75,
+      "avg_cost": 104.005826925,
+      "invested": 702.0393317437499,
+      "last_buy_at": "2026-12-03T14:15:00+00:00"
     },
-    "ONDOINR": {
-      "qty": 45.2,
-      "avg_cost": 29.9118154335,
-      "invested": 1352.0140575942,
-      "last_buy_at": "2026-12-01T12:48:26+00:00"
+    "APTINR": {
+      "qty": 28.64,
+      "avg_cost": 38.2022365725,
+      "invested": 1094.1120554364,
+      "last_buy_at": "2026-12-03T14:15:00+00:00"
+    },
+    "GALAINR": {
+      "qty": 4890.26,
+      "avg_cost": 0.13692514836,
+      "invested": 669.5995760189736,
+      "last_buy_at": "2026-12-03T14:15:01+00:00"
     }
   }
 }

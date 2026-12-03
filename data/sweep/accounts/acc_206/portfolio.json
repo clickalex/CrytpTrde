@@ -1,17 +1,23 @@
 {
-  "cash_inr": 2714.6658517531764,
-  "realized_pnl": -4814.022864122853,
-  "total_trades": 569,
-  "sell_count": 284,
+  "cash_inr": 2194.2025951164396,
+  "realized_pnl": -4840.940395578153,
+  "total_trades": 572,
+  "sell_count": 285,
   "gross_gains": 2145.42,
-  "gross_losses": -6959.4,
-  "total_tds": 1922.14,
+  "gross_losses": -6986.32,
+  "total_tds": 1927.37,
   "holdings": {
-    "TRXINR": {
-      "qty": 17.9,
-      "avg_cost": 30.6769618155,
-      "invested": 549.11761649745,
-      "last_buy_at": "2026-11-30T23:47:24+00:00"
+    "BTCINR": {
+      "qty": 9e-05,
+      "avg_cost": 5467992.12944985,
+      "invested": 492.1192916504865,
+      "last_buy_at": "2026-12-03T13:53:00+00:00"
+    },
+    "DOGEINR": {
+      "qty": 97.0,
+      "avg_cost": 5.6218229067,
+      "invested": 545.3168219499,
+      "last_buy_at": "2026-12-03T13:53:00+00:00"
     }
   }
 }

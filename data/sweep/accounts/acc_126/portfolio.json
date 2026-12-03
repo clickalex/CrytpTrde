@@ -1,23 +1,29 @@
 {
-  "cash_inr": 3735.6236720672423,
-  "realized_pnl": -3114.3247558739313,
-  "total_trades": 244,
-  "sell_count": 121,
+  "cash_inr": 3236.5344535104446,
+  "realized_pnl": -3264.774707511111,
+  "total_trades": 249,
+  "sell_count": 123,
   "gross_gains": 1637.88,
-  "gross_losses": -4752.22,
-  "total_tds": 1362.89,
+  "gross_losses": -4902.67,
+  "total_tds": 1379.27,
   "holdings": {
-    "POLYXINR": {
-      "qty": 313.2,
-      "avg_cost": 2.7257839108499997,
-      "invested": 853.7155208782199,
-      "last_buy_at": "2026-11-30T23:40:27+00:00"
+    "BTCINR": {
+      "qty": 0.00013,
+      "avg_cost": 5467992.12944985,
+      "invested": 710.8389768284804,
+      "last_buy_at": "2026-12-03T13:47:09+00:00"
     },
-    "CHRINR": {
-      "qty": 668.0,
-      "avg_cost": 1.39739364765,
-      "invested": 933.4589566302,
-      "last_buy_at": "2026-12-01T12:12:22+00:00"
+    "SOLINR": {
+      "qty": 0.09,
+      "avg_cost": 6660.679375350001,
+      "invested": 599.4611437815,
+      "last_buy_at": "2026-12-03T13:47:09+00:00"
+    },
+    "TOKENINR": {
+      "qty": 7466.892,
+      "avg_cost": 0.10836235409999999,
+      "invested": 809.1299949304571,
+      "last_buy_at": "2026-12-03T13:47:14+00:00"
     }
   }
 }

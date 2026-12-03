@@ -1,11 +1,11 @@
 {
-  "cash_inr": 2024.9376726457556,
-  "realized_pnl": -2621.3480311500894,
-  "total_trades": 357,
-  "sell_count": 177,
+  "cash_inr": 1337.731043824073,
+  "realized_pnl": -2703.952725433934,
+  "total_trades": 362,
+  "sell_count": 179,
   "gross_gains": 3291.4,
-  "gross_losses": -5912.75,
-  "total_tds": 1921.92,
+  "gross_losses": -5995.35,
+  "total_tds": 1932.61,
   "holdings": {
     "USDTINR": {
       "qty": 23.25,
@@ -13,17 +13,23 @@
       "invested": 2281.4531915175,
       "last_buy_at": "2026-09-22T01:49:11+00:00"
     },
-    "PEPEINR": {
-      "qty": 1701650.0,
-      "avg_cost": 0.0003549317772,
-      "invested": 603.96965867238,
-      "last_buy_at": "2026-11-28T20:26:17+00:00"
+    "BTCINR": {
+      "qty": 0.00011,
+      "avg_cost": 5467992.12944985,
+      "invested": 601.4791342394835,
+      "last_buy_at": "2026-12-03T13:50:26+00:00"
     },
-    "CHRINR": {
-      "qty": 391.0,
-      "avg_cost": 1.39739364765,
-      "invested": 546.38091623115,
-      "last_buy_at": "2026-12-01T12:16:47+00:00"
+    "GASINR": {
+      "qty": 5.8,
+      "avg_cost": 98.18710902000001,
+      "invested": 569.4852323160001,
+      "last_buy_at": "2026-12-03T13:50:26+00:00"
+    },
+    "TOKENINR": {
+      "qty": 5290.5827,
+      "avg_cost": 0.10836235409999997,
+      "invested": 573.299995932734,
+      "last_buy_at": "2026-12-03T13:50:30+00:00"
     }
   }
 }

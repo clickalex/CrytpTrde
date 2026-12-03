@@ -1,11 +1,11 @@
 {
-  "cash_inr": 541.6500091745647,
-  "realized_pnl": -2753.966482892456,
-  "total_trades": 234,
-  "sell_count": 113,
+  "cash_inr": 458.55205033563277,
+  "realized_pnl": -3010.660377998861,
+  "total_trades": 240,
+  "sell_count": 116,
   "gross_gains": 3041.11,
-  "gross_losses": -5795.09,
-  "total_tds": 1098.52,
+  "gross_losses": -6051.78,
+  "total_tds": 1117.59,
   "holdings": {
     "USDTINR": {
       "qty": 7.17,
@@ -25,18 +25,6 @@
       "invested": 633.356928204,
       "last_buy_at": "2026-11-21T03:08:31+00:00"
     },
-    "BTCINR": {
-      "qty": 0.00011,
-      "avg_cost": 6479490.40864125,
-      "invested": 712.7439449505375,
-      "last_buy_at": "2026-11-21T18:48:33+00:00"
-    },
-    "SUIINR": {
-      "qty": 9.2,
-      "avg_cost": 69.932776914,
-      "invested": 643.3815476088,
-      "last_buy_at": "2026-11-22T00:09:38+00:00"
-    },
     "FARTCOININR": {
       "qty": 99.83,
       "avg_cost": 8.3374916625,
@@ -49,11 +37,23 @@
       "invested": 690.2198905438336,
       "last_buy_at": "2026-11-25T02:45:26+00:00"
     },
-    "DOGEINR": {
-      "qty": 130.0,
-      "avg_cost": 6.2004898956,
-      "invested": 806.063686428,
-      "last_buy_at": "2026-12-01T00:06:19+00:00"
+    "ETHINR": {
+      "qty": 0.0042,
+      "avg_cost": 160740.73009994996,
+      "invested": 675.1110664197898,
+      "last_buy_at": "2026-12-03T14:09:04+00:00"
+    },
+    "NEARINR": {
+      "qty": 1.8,
+      "avg_cost": 338.78758913999997,
+      "invested": 609.8176604519999,
+      "last_buy_at": "2026-12-03T14:09:04+00:00"
+    },
+    "ONDOINR": {
+      "qty": 25.4,
+      "avg_cost": 26.952381456,
+      "invested": 684.5904889824,
+      "last_buy_at": "2026-12-03T14:09:04+00:00"
     }
   }
 }

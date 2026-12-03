@@ -1,17 +1,23 @@
 {
-  "cash_inr": 1241.7872899834817,
-  "realized_pnl": -4639.988342037823,
-  "total_trades": 343,
-  "sell_count": 171,
+  "cash_inr": 551.5892380393182,
+  "realized_pnl": -4701.082847947113,
+  "total_trades": 346,
+  "sell_count": 172,
   "gross_gains": 4486.92,
-  "gross_losses": -9126.9,
-  "total_tds": 3200.53,
+  "gross_losses": -9187.99,
+  "total_tds": 3209.1,
   "holdings": {
-    "PEPEINR": {
-      "qty": 2585539.0,
-      "avg_cost": 0.00035493177719999995,
-      "invested": 917.6899522899107,
-      "last_buy_at": "2026-11-28T20:26:13+00:00"
+    "BTCINR": {
+      "qty": 0.00013,
+      "avg_cost": 5467992.12944985,
+      "invested": 710.8389768284804,
+      "last_buy_at": "2026-12-03T13:50:10+00:00"
+    },
+    "TOKENINR": {
+      "qty": 7635.3084,
+      "avg_cost": 0.10836235409999999,
+      "invested": 827.3799925035044,
+      "last_buy_at": "2026-12-03T13:50:14+00:00"
     }
   }
 }

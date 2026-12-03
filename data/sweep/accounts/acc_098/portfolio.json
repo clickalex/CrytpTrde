@@ -1,23 +1,29 @@
 {
-  "cash_inr": 3051.4018929329222,
-  "realized_pnl": -3768.83292707745,
-  "total_trades": 90,
-  "sell_count": 44,
+  "cash_inr": 1946.097134252862,
+  "realized_pnl": -3881.7790705383404,
+  "total_trades": 93,
+  "sell_count": 45,
   "gross_gains": 1183.8,
-  "gross_losses": -4952.64,
-  "total_tds": 888.65,
+  "gross_losses": -5065.59,
+  "total_tds": 900.35,
   "holdings": {
-    "TOSHIINR": {
-      "qty": 156773.0,
-      "avg_cost": 0.008175248581499999,
-      "invested": 1281.6582458674993,
-      "last_buy_at": "2026-11-28T12:07:40+00:00"
-    },
     "ALTINR": {
       "qty": 2268.0,
       "avg_cost": 0.44506682219999993,
       "invested": 1009.4115527495999,
       "last_buy_at": "2026-11-29T01:28:54+00:00"
+    },
+    "BTCINR": {
+      "qty": 0.00027,
+      "avg_cost": 5467992.12944985,
+      "invested": 1476.3578749514595,
+      "last_buy_at": "2026-12-03T13:45:07+00:00"
+    },
+    "SOLINR": {
+      "qty": 0.118,
+      "avg_cost": 6660.67937535,
+      "invested": 785.9601662913,
+      "last_buy_at": "2026-12-03T13:45:07+00:00"
     }
   }
 }

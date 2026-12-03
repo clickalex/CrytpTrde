@@ -1,17 +1,35 @@
 {
-  "cash_inr": 6275.0047957354955,
-  "realized_pnl": -2107.4707609861016,
-  "total_trades": 273,
-  "sell_count": 136,
+  "cash_inr": 4682.534820463549,
+  "realized_pnl": -2156.1555401239016,
+  "total_trades": 278,
+  "sell_count": 137,
   "gross_gains": 984.07,
-  "gross_losses": -3091.53,
-  "total_tds": 990.12,
+  "gross_losses": -3140.21,
+  "total_tds": 995.91,
   "holdings": {
-    "CHRINR": {
-      "qty": 449.0,
-      "avg_cost": 1.3973936476500002,
-      "invested": 627.4297477948501,
-      "last_buy_at": "2026-12-01T12:12:40+00:00"
+    "BTCINR": {
+      "qty": 0.00011,
+      "avg_cost": 5467992.12944985,
+      "invested": 601.4791342394835,
+      "last_buy_at": "2026-12-03T13:47:22+00:00"
+    },
+    "SOLINR": {
+      "qty": 0.085,
+      "avg_cost": 6660.679375350001,
+      "invested": 566.1577469047501,
+      "last_buy_at": "2026-12-03T13:47:23+00:00"
+    },
+    "BNBINR": {
+      "qty": 0.009,
+      "avg_cost": 53056.091388299996,
+      "invested": 477.5048224946999,
+      "last_buy_at": "2026-12-03T13:47:23+00:00"
+    },
+    "TOKENINR": {
+      "qty": 4801.2984,
+      "avg_cost": 0.10836235409999999,
+      "invested": 520.2799973605634,
+      "last_buy_at": "2026-12-03T13:47:27+00:00"
     }
   }
 }

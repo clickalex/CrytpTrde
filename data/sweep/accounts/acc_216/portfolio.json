@@ -1,23 +1,17 @@
 {
-  "cash_inr": 1079.8044461834672,
-  "realized_pnl": -3873.2887053790364,
-  "total_trades": 335,
-  "sell_count": 165,
+  "cash_inr": 1003.9222074780063,
+  "realized_pnl": -4019.634888114245,
+  "total_trades": 339,
+  "sell_count": 167,
   "gross_gains": 2811.4,
-  "gross_losses": -6684.65,
-  "total_tds": 1495.19,
+  "gross_losses": -6831.0,
+  "total_tds": 1507.84,
   "holdings": {
     "APTINR": {
       "qty": 24.42,
       "avg_cost": 39.33893964,
       "invested": 960.6569060088,
       "last_buy_at": "2026-11-21T02:53:19+00:00"
-    },
-    "BTCINR": {
-      "qty": 0.00011,
-      "avg_cost": 6275972.787984899,
-      "invested": 690.357006678339,
-      "last_buy_at": "2026-11-25T02:42:33+00:00"
     },
     "ARBINR": {
       "qty": 50.1,
@@ -31,11 +25,17 @@
       "invested": 586.8820471263749,
       "last_buy_at": "2026-11-28T20:26:54+00:00"
     },
-    "DOTINR": {
-      "qty": 10.7373,
-      "avg_cost": 67.04244647099999,
-      "invested": 719.8548604930681,
-      "last_buy_at": "2026-11-29T01:31:37+00:00"
+    "ETHINR": {
+      "qty": 0.0041,
+      "avg_cost": 160740.73009995,
+      "invested": 659.036993409795,
+      "last_buy_at": "2026-12-03T13:53:51+00:00"
+    },
+    "ADAINR": {
+      "qty": 46.9,
+      "avg_cost": 14.2443416115,
+      "invested": 668.0596215793499,
+      "last_buy_at": "2026-12-03T13:53:51+00:00"
     }
   }
 }

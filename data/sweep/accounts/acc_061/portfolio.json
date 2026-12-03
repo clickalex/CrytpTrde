@@ -1,17 +1,29 @@
 {
-  "cash_inr": 4041.102019104348,
-  "realized_pnl": -2457.882907498793,
-  "total_trades": 63,
-  "sell_count": 31,
+  "cash_inr": 3550.980723532651,
+  "realized_pnl": -2578.403755046108,
+  "total_trades": 67,
+  "sell_count": 32,
   "gross_gains": 211.55,
-  "gross_losses": -2669.46,
-  "total_tds": 695.25,
+  "gross_losses": -2789.98,
+  "total_tds": 722.13,
   "holdings": {
-    "BIOINR": {
-      "qty": 1862.1,
-      "avg_cost": 1.50675750225,
-      "invested": 2805.7331449397248,
-      "last_buy_at": "2026-11-28T20:24:44+00:00"
+    "BTCINR": {
+      "qty": 0.00029,
+      "avg_cost": 5467992.12944985,
+      "invested": 1585.7177175404565,
+      "last_buy_at": "2026-12-03T13:42:26+00:00"
+    },
+    "SOLINR": {
+      "qty": 0.147,
+      "avg_cost": 6660.67937535,
+      "invested": 979.1198681764499,
+      "last_buy_at": "2026-12-03T13:42:26+00:00"
+    },
+    "BNBINR": {
+      "qty": 0.011,
+      "avg_cost": 53056.091388299996,
+      "invested": 583.6170052713,
+      "last_buy_at": "2026-12-03T13:42:26+00:00"
     }
   }
 }

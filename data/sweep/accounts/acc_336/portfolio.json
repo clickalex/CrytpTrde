@@ -1,24 +1,12 @@
 {
-  "cash_inr": 873.6894503694418,
-  "realized_pnl": -3804.69539059341,
-  "total_trades": 514,
-  "sell_count": 254,
-  "gross_gains": 3980.63,
-  "gross_losses": -7785.47,
-  "total_tds": 1781.59,
+  "cash_inr": 833.327895812748,
+  "realized_pnl": -3928.1205180253555,
+  "total_trades": 520,
+  "sell_count": 257,
+  "gross_gains": 3996.59,
+  "gross_losses": -7924.86,
+  "total_tds": 1797.97,
   "holdings": {
-    "USDTINR": {
-      "qty": 5.35,
-      "avg_cost": 100.70087527499999,
-      "invested": 538.7496827212499,
-      "last_buy_at": "2026-08-30T20:01:14+00:00"
-    },
-    "BRISEINR": {
-      "qty": 661596747.0,
-      "avg_cost": 9.51425475e-07,
-      "invested": 629.4599992729298,
-      "last_buy_at": "2026-11-22T20:14:20+00:00"
-    },
     "GALAINR": {
       "qty": 4529.56,
       "avg_cost": 0.134531562165,
@@ -31,17 +19,29 @@
       "invested": 588.8196411302205,
       "last_buy_at": "2026-11-25T02:44:15+00:00"
     },
-    "JUPINR": {
-      "qty": 22.8,
-      "avg_cost": 25.943870452499997,
-      "invested": 591.520246317,
-      "last_buy_at": "2026-11-28T12:18:37+00:00"
-    },
     "ARBINR": {
       "qty": 49.1,
       "avg_cost": 11.855762918999996,
       "invested": 582.1179593228999,
       "last_buy_at": "2026-11-28T12:18:37+00:00"
+    },
+    "LINKINR": {
+      "qty": 0.64,
+      "avg_cost": 881.4205900499999,
+      "invested": 564.109177632,
+      "last_buy_at": "2026-12-03T14:02:43+00:00"
+    },
+    "ORCAINR": {
+      "qty": 4.27,
+      "avg_cost": 127.060368435,
+      "invested": 542.54777321745,
+      "last_buy_at": "2026-12-03T14:02:43+00:00"
+    },
+    "CHRINR": {
+      "qty": 413.0,
+      "avg_cost": 1.3405084192499999,
+      "invested": 553.6299771502499,
+      "last_buy_at": "2026-12-03T14:02:43+00:00"
     }
   }
 }

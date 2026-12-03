@@ -1,10 +1,17 @@
 {
-  "cash_inr": 5116.147470852517,
+  "cash_inr": 4617.851207542672,
   "realized_pnl": -2991.8421893664945,
-  "total_trades": 722,
+  "total_trades": 723,
   "sell_count": 361,
   "gross_gains": 1929.73,
   "gross_losses": -4921.52,
   "total_tds": 1892.05,
-  "holdings": {}
+  "holdings": {
+    "ETHINR": {
+      "qty": 0.0031,
+      "avg_cost": 160740.73009995,
+      "invested": 498.29626330984496,
+      "last_buy_at": "2026-12-03T13:59:50+00:00"
+    }
+  }
 }

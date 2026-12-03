@@ -1,35 +1,41 @@
 {
-  "cash_inr": 1758.7610437134167,
-  "realized_pnl": -3193.0457248242205,
-  "total_trades": 318,
-  "sell_count": 157,
+  "cash_inr": 1761.7923529547893,
+  "realized_pnl": -3524.935253180297,
+  "total_trades": 327,
+  "sell_count": 161,
   "gross_gains": 3148.57,
-  "gross_losses": -6341.57,
-  "total_tds": 1644.96,
+  "gross_losses": -6673.46,
+  "total_tds": 1675.7,
   "holdings": {
-    "CAKEINR": {
-      "qty": 7.95,
-      "avg_cost": 165.00722238,
-      "invested": 1311.807417921,
-      "last_buy_at": "2026-11-27T19:40:47+00:00"
+    "BTCINR": {
+      "qty": 9e-05,
+      "avg_cost": 5467992.12944985,
+      "invested": 492.1192916504865,
+      "last_buy_at": "2026-12-03T13:49:16+00:00"
     },
-    "TOSHIINR": {
-      "qty": 79412.0,
-      "avg_cost": 0.008175248581499999,
-      "invested": 649.2128403540779,
-      "last_buy_at": "2026-11-28T12:10:14+00:00"
+    "PENGUINR": {
+      "qty": 1722.0,
+      "avg_cost": 0.420399864885,
+      "invested": 723.9285673319699,
+      "last_buy_at": "2026-12-03T13:49:16+00:00"
     },
-    "POLYXINR": {
-      "qty": 253.3,
-      "avg_cost": 2.7257839108499997,
-      "invested": 690.441064618305,
-      "last_buy_at": "2026-11-30T23:42:55+00:00"
+    "SEIINR": {
+      "qty": 145.2,
+      "avg_cost": 3.4906298426999998,
+      "invested": 506.8394531600399,
+      "last_buy_at": "2026-12-03T13:49:16+00:00"
     },
-    "CHRINR": {
-      "qty": 538.0,
-      "avg_cost": 1.39739364765,
-      "invested": 751.7977824357,
-      "last_buy_at": "2026-12-01T12:15:14+00:00"
+    "GASINR": {
+      "qty": 5.7,
+      "avg_cost": 98.18710902000001,
+      "invested": 559.666521414,
+      "last_buy_at": "2026-12-03T13:49:16+00:00"
+    },
+    "TOKENINR": {
+      "qty": 6967.7334,
+      "avg_cost": 0.10836235409999999,
+      "invested": 755.0399939651969,
+      "last_buy_at": "2026-12-03T13:49:20+00:00"
     }
   }
 }
