@@ -1,23 +1,17 @@
 {
-  "cash_inr": 2742.465792098457,
-  "realized_pnl": -1780.6582927823329,
-  "total_trades": 195,
-  "sell_count": 95,
+  "cash_inr": 1729.461912069747,
+  "realized_pnl": -1814.5229609872954,
+  "total_trades": 198,
+  "sell_count": 96,
   "gross_gains": 3247.74,
-  "gross_losses": -5028.4,
-  "total_tds": 1263.82,
+  "gross_losses": -5062.26,
+  "total_tds": 1271.69,
   "holdings": {
     "GASINR": {
       "qty": 10.2323,
       "avg_cost": 96.2532115545,
       "invested": 984.8917365891103,
       "last_buy_at": "2026-11-25T02:41:32+00:00"
-    },
-    "BTCINR": {
-      "qty": 0.00015,
-      "avg_cost": 5467992.12944985,
-      "invested": 820.1988194174775,
-      "last_buy_at": "2026-12-03T13:48:41+00:00"
     },
     "SOLINR": {
       "qty": 0.088,
@@ -36,6 +30,18 @@
       "avg_cost": 0.1083623541,
       "invested": 1175.3299944456471,
       "last_buy_at": "2026-12-03T13:48:45+00:00"
+    },
+    "XRPINR": {
+      "qty": 12.3,
+      "avg_cost": 85.3929401325,
+      "invested": 1050.33316362975,
+      "last_buy_at": "2026-12-04T08:46:26+00:00"
+    },
+    "APEINR": {
+      "qty": 148.45,
+      "avg_cost": 4.9924799925,
+      "invested": 741.1336548866249,
+      "last_buy_at": "2026-12-04T08:46:26+00:00"
     }
   }
 }

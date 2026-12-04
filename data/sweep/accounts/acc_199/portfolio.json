@@ -1,18 +1,12 @@
 {
-  "cash_inr": 352.76893272712846,
-  "realized_pnl": -3747.0913113628158,
-  "total_trades": 211,
-  "sell_count": 103,
+  "cash_inr": 1621.5472029227285,
+  "realized_pnl": -3853.119292822855,
+  "total_trades": 214,
+  "sell_count": 105,
   "gross_gains": 2822.14,
-  "gross_losses": -6569.24,
-  "total_tds": 1419.64,
+  "gross_losses": -6675.27,
+  "total_tds": 1438.29,
   "holdings": {
-    "TRBINR": {
-      "qty": 0.484,
-      "avg_cost": 1337.4037677000001,
-      "invested": 647.3034235668,
-      "last_buy_at": "2026-11-25T02:42:18+00:00"
-    },
     "SOLINR": {
       "qty": 0.218,
       "avg_cost": 6660.679375350001,
@@ -25,17 +19,17 @@
       "invested": 530.560913883,
       "last_buy_at": "2026-12-03T13:52:25+00:00"
     },
-    "PENGUINR": {
-      "qty": 3144.0,
-      "avg_cost": 0.4203998648849999,
-      "invested": 1321.7371751984397,
-      "last_buy_at": "2026-12-03T13:52:25+00:00"
-    },
     "SEIINR": {
       "qty": 151.5,
       "avg_cost": 3.4906298426999998,
       "invested": 528.8304211690499,
       "last_buy_at": "2026-12-03T13:52:25+00:00"
+    },
+    "CAKEINR": {
+      "qty": 3.93,
+      "avg_cost": 146.45943312,
+      "invested": 575.5855721616,
+      "last_buy_at": "2026-12-04T08:48:52+00:00"
     }
   }
 }

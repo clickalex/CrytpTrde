@@ -1,11 +1,11 @@
 {
-  "cash_inr": 503.9144031590365,
-  "realized_pnl": -3826.337038679127,
-  "total_trades": 622,
-  "sell_count": 308,
+  "cash_inr": 744.6186816939166,
+  "realized_pnl": -3902.507475014427,
+  "total_trades": 625,
+  "sell_count": 310,
   "gross_gains": 4736.52,
-  "gross_losses": -8562.87,
-  "total_tds": 2445.27,
+  "gross_losses": -8639.04,
+  "total_tds": 2455.23,
   "holdings": {
     "LINKINR": {
       "qty": 0.66,
@@ -19,18 +19,6 @@
       "invested": 542.0601426239999,
       "last_buy_at": "2026-12-03T14:04:19+00:00"
     },
-    "ORCAINR": {
-      "qty": 4.17,
-      "avg_cost": 127.06036843500003,
-      "invested": 529.8417363739501,
-      "last_buy_at": "2026-12-03T14:04:19+00:00"
-    },
-    "CHRINR": {
-      "qty": 404.0,
-      "avg_cost": 1.3405084192499999,
-      "invested": 541.565401377,
-      "last_buy_at": "2026-12-03T14:04:19+00:00"
-    },
     "HMSTRINR": {
       "qty": 48209.0,
       "avg_cost": 0.0108993299415,
@@ -42,6 +30,12 @@
       "avg_cost": 0.007582360285499999,
       "invested": 503.893335133188,
       "last_buy_at": "2026-12-03T14:04:22+00:00"
+    },
+    "PYTHINR": {
+      "qty": 160.9,
+      "avg_cost": 4.627533210299999,
+      "invested": 744.5700935372699,
+      "last_buy_at": "2026-12-04T08:56:12+00:00"
     }
   }
 }
