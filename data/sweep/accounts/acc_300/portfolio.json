@@ -1,35 +1,29 @@
 {
-  "cash_inr": 204.46431233882902,
-  "realized_pnl": -4868.119658017148,
-  "total_trades": 206,
-  "sell_count": 101,
+  "cash_inr": 171.65256315100441,
+  "realized_pnl": -5482.580035403438,
+  "total_trades": 213,
+  "sell_count": 105,
   "gross_gains": 3148.11,
-  "gross_losses": -8016.21,
-  "total_tds": 1443.89,
+  "gross_losses": -8630.67,
+  "total_tds": 1472.61,
   "holdings": {
-    "SEIINR": {
-      "qty": 239.0,
-      "avg_cost": 3.4906298426999993,
-      "invested": 834.2605324052998,
-      "last_buy_at": "2026-12-03T14:00:02+00:00"
+    "ORCAINR": {
+      "qty": 12.02,
+      "avg_cost": 110.65579024499999,
+      "invested": 1330.0825987448998,
+      "last_buy_at": "2026-12-06T00:42:22+00:00"
     },
-    "ARBINR": {
-      "qty": 89.1,
-      "avg_cost": 12.118156049999998,
-      "invested": 1079.7277040549998,
-      "last_buy_at": "2026-12-04T08:53:34+00:00"
+    "APEINR": {
+      "qty": 241.1,
+      "avg_cost": 3.5563282755000003,
+      "invested": 857.43074722305,
+      "last_buy_at": "2026-12-06T00:42:22+00:00"
     },
-    "FARTCOININR": {
-      "qty": 92.86,
-      "avg_cost": 8.105143546499999,
-      "invested": 752.64362972799,
-      "last_buy_at": "2026-12-04T08:53:34+00:00"
-    },
-    "POLYXINR": {
-      "qty": 328.3,
-      "avg_cost": 2.4882279922499997,
-      "invested": 816.8852498556749,
-      "last_buy_at": "2026-12-04T08:53:34+00:00"
+    "ALTINR": {
+      "qty": 1898.0,
+      "avg_cost": 0.36124123035,
+      "invested": 685.6358552043,
+      "last_buy_at": "2026-12-06T00:42:23+00:00"
     }
   }
 }

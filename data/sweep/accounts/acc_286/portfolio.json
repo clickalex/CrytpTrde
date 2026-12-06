@@ -1,10 +1,17 @@
 {
-  "cash_inr": 2937.2403756506105,
+  "cash_inr": 2389.9692015889987,
   "realized_pnl": -4576.096255688958,
-  "total_trades": 870,
+  "total_trades": 871,
   "sell_count": 435,
   "gross_gains": 3678.83,
   "gross_losses": -8255.03,
   "total_tds": 2486.66,
-  "holdings": {}
+  "holdings": {
+    "BTCINR": {
+      "qty": 0.00012,
+      "avg_cost": 4560593.117180101,
+      "invested": 547.2711740616121,
+      "last_buy_at": "2026-12-06T00:41:17+00:00"
+    }
+  }
 }
