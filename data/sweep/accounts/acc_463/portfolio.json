@@ -1,23 +1,23 @@
 {
-  "cash_inr": 426.24697037386363,
-  "realized_pnl": -5575.807419436374,
-  "total_trades": 568,
-  "sell_count": 283,
-  "gross_gains": 3244.18,
+  "cash_inr": 484.38846666675,
+  "realized_pnl": -5468.431181211958,
+  "total_trades": 570,
+  "sell_count": 284,
+  "gross_gains": 3351.56,
   "gross_losses": -8820.0,
-  "total_tds": 2673.27,
+  "total_tds": 2681.2,
   "holdings": {
-    "PEPEINR": {
-      "qty": 2170165.0,
-      "avg_cost": 0.00031577310764999996,
-      "invested": 685.2797461632622,
-      "last_buy_at": "2026-12-06T00:54:25+00:00"
-    },
     "BRISEINR": {
       "qty": 804032843.0,
       "avg_cost": 7.951913970000001e-07,
       "invested": 639.3599996590517,
       "last_buy_at": "2026-12-06T00:54:26+00:00"
+    },
+    "TOKENINR": {
+      "qty": 6767.6436,
+      "avg_cost": 0.10736085360000001,
+      "invested": 726.5799937565771,
+      "last_buy_at": "2026-12-06T18:00:54+00:00"
     }
   }
 }
