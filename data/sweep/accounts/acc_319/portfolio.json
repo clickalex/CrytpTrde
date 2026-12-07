@@ -1,23 +1,17 @@
 {
-  "cash_inr": 443.4182300651805,
-  "realized_pnl": -4740.274816700138,
-  "total_trades": 484,
-  "sell_count": 240,
+  "cash_inr": 406.24722882733465,
+  "realized_pnl": -4778.376177745298,
+  "total_trades": 486,
+  "sell_count": 241,
   "gross_gains": 4540.91,
-  "gross_losses": -9281.2,
-  "total_tds": 2225.66,
+  "gross_losses": -9319.3,
+  "total_tds": 2231.45,
   "holdings": {
     "TRBINR": {
       "qty": 0.598,
       "avg_cost": 1151.62542495,
       "invested": 688.6720041200999,
       "last_buy_at": "2026-12-06T08:24:03+00:00"
-    },
-    "PYTHINR": {
-      "qty": 136.3,
-      "avg_cost": 4.520072206649999,
-      "invested": 616.085841766395,
-      "last_buy_at": "2026-12-06T17:47:45+00:00"
     },
     "RENDERINR": {
       "qty": 5.56,
@@ -30,6 +24,12 @@
       "avg_cost": 1.1594371288499996,
       "invested": 663.1980377021998,
       "last_buy_at": "2026-12-06T23:55:03+00:00"
+    },
+    "BONKINR": {
+      "qty": 2991430.0,
+      "avg_cost": 0.00020370520169999998,
+      "invested": 609.369851521431,
+      "last_buy_at": "2026-12-07T16:13:37+00:00"
     }
   }
 }
