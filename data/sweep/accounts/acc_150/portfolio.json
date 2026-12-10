@@ -1,10 +1,17 @@
 {
-  "cash_inr": 5354.3423952909925,
+  "cash_inr": 4283.887584365492,
   "realized_pnl": -3211.5750150086574,
-  "total_trades": 268,
+  "total_trades": 269,
   "sell_count": 134,
   "gross_gains": 1637.58,
   "gross_losses": -4849.2,
   "total_tds": 1434.12,
-  "holdings": {}
+  "holdings": {
+    "CHILLGUYINR": {
+      "qty": 1505.0,
+      "avg_cost": 0.7112656551,
+      "invested": 1070.4548109255,
+      "last_buy_at": "2026-12-10T07:10:58+00:00"
+    }
+  }
 }
