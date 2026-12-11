@@ -1,18 +1,12 @@
 {
-  "cash_inr": 745.7720365702553,
-  "realized_pnl": -3825.832792249089,
-  "total_trades": 346,
-  "sell_count": 171,
+  "cash_inr": 584.4929402238272,
+  "realized_pnl": -3912.513158940309,
+  "total_trades": 348,
+  "sell_count": 172,
   "gross_gains": 3933.82,
-  "gross_losses": -7759.64,
-  "total_tds": 1635.31,
+  "gross_losses": -7846.32,
+  "total_tds": 1642.54,
   "holdings": {
-    "PENGUINR": {
-      "qty": 2252.0,
-      "avg_cost": 0.35939846943000003,
-      "invested": 809.36535315636,
-      "last_buy_at": "2026-12-06T00:56:59+00:00"
-    },
     "DOTINR": {
       "qty": 14.8741,
       "avg_cost": 55.38798515249999,
@@ -30,6 +24,12 @@
       "avg_cost": 2.4847227404999996,
       "invested": 1118.6221777730998,
       "last_buy_at": "2026-12-08T05:41:21+00:00"
+    },
+    "BONKINR": {
+      "qty": 4634285.0,
+      "avg_cost": 0.00018918344445,
+      "invested": 876.7299988629682,
+      "last_buy_at": "2026-12-11T16:07:17+00:00"
     }
   }
 }

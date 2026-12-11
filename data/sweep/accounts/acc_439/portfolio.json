@@ -1,24 +1,12 @@
 {
-  "cash_inr": 530.0221132494834,
-  "realized_pnl": -4153.71651661889,
-  "total_trades": 376,
-  "sell_count": 185,
+  "cash_inr": 365.90628335218355,
+  "realized_pnl": -4220.96737231079,
+  "total_trades": 380,
+  "sell_count": 187,
   "gross_gains": 4467.18,
-  "gross_losses": -8620.92,
-  "total_tds": 1659.08,
+  "gross_losses": -8688.17,
+  "total_tds": 1669.64,
   "holdings": {
-    "USDTINR": {
-      "qty": 5.86,
-      "avg_cost": 100.98129541499999,
-      "invested": 591.7503911319,
-      "last_buy_at": "2026-11-10T18:26:44+00:00"
-    },
-    "NEARINR": {
-      "qty": 1.8,
-      "avg_cost": 294.9619272599999,
-      "invested": 530.9314690679998,
-      "last_buy_at": "2026-12-06T00:52:44+00:00"
-    },
     "DOGEINR": {
       "qty": 115.0,
       "avg_cost": 4.687923690450001,
@@ -42,6 +30,18 @@
       "avg_cost": 0.0101562165705,
       "invested": 795.0184769221695,
       "last_buy_at": "2026-12-08T05:38:22+00:00"
+    },
+    "LINKINR": {
+      "qty": 0.93,
+      "avg_cost": 713.9196314249999,
+      "invested": 663.94525722525,
+      "last_buy_at": "2026-12-11T16:02:58+00:00"
+    },
+    "ICPINR": {
+      "qty": 3.53,
+      "avg_cost": 154.40133208499995,
+      "invested": 545.0367022600498,
+      "last_buy_at": "2026-12-11T16:02:58+00:00"
     }
   }
 }
