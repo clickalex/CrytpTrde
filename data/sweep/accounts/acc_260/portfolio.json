@@ -1,18 +1,12 @@
 {
-  "cash_inr": 201.51027259544685,
-  "realized_pnl": -5418.503786022624,
-  "total_trades": 437,
-  "sell_count": 217,
+  "cash_inr": 152.94738020442435,
+  "realized_pnl": -5449.716426854581,
+  "total_trades": 439,
+  "sell_count": 218,
   "gross_gains": 4600.63,
-  "gross_losses": -10019.17,
-  "total_tds": 2437.6,
+  "gross_losses": -10050.38,
+  "total_tds": 2443.2,
   "holdings": {
-    "HMSTRINR": {
-      "qty": 57935.0,
-      "avg_cost": 0.010187263085999999,
-      "invested": 590.19908688741,
-      "last_buy_at": "2026-12-10T07:17:52+00:00"
-    },
     "SUIINR": {
       "qty": 9.4,
       "avg_cost": 58.105056008999995,
@@ -24,6 +18,12 @@
       "avg_cost": 0.00018918344444999996,
       "invested": 806.009822025558,
       "last_buy_at": "2026-12-11T15:49:50+00:00"
+    },
+    "GASINR": {
+      "qty": 6.8,
+      "avg_cost": 88.52262919500001,
+      "invested": 601.953878526,
+      "last_buy_at": "2026-12-13T14:00:15+00:00"
     }
   }
 }

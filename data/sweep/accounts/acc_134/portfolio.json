@@ -1,11 +1,11 @@
 {
-  "cash_inr": 3651.932813488865,
-  "realized_pnl": -2952.2261803658694,
-  "total_trades": 241,
-  "sell_count": 119,
-  "gross_gains": 2230.65,
+  "cash_inr": 2970.043395021966,
+  "realized_pnl": -2909.657000346944,
+  "total_trades": 244,
+  "sell_count": 120,
+  "gross_gains": 2273.22,
   "gross_losses": -5182.84,
-  "total_tds": 1103.57,
+  "total_tds": 1111.52,
   "holdings": {
     "APTINR": {
       "qty": 27.23,
@@ -13,17 +13,23 @@
       "invested": 939.4538084281348,
       "last_buy_at": "2026-12-11T15:40:41+00:00"
     },
-    "PUMPINR": {
-      "qty": 3241.0,
-      "avg_cost": 0.231897440775,
-      "invested": 751.579605551775,
-      "last_buy_at": "2026-12-11T15:40:41+00:00"
-    },
     "ALTINR": {
       "qty": 1646.0,
       "avg_cost": 0.36524723235,
       "invested": 601.1969444481,
       "last_buy_at": "2026-12-11T15:40:42+00:00"
+    },
+    "GASINR": {
+      "qty": 8.2,
+      "avg_cost": 88.522629195,
+      "invested": 725.8855593989999,
+      "last_buy_at": "2026-12-13T13:50:20+00:00"
+    },
+    "CHRINR": {
+      "qty": 646.0,
+      "avg_cost": 1.1489213735999997,
+      "invested": 742.2032073455998,
+      "last_buy_at": "2026-12-13T13:50:25+00:00"
     }
   }
 }
