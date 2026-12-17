@@ -1,18 +1,12 @@
 {
-  "cash_inr": 598.9470661960476,
-  "realized_pnl": -4763.609881821583,
-  "total_trades": 560,
-  "sell_count": 278,
+  "cash_inr": 634.3797807913624,
+  "realized_pnl": -4776.689235321598,
+  "total_trades": 562,
+  "sell_count": 279,
   "gross_gains": 4718.54,
-  "gross_losses": -9482.12,
-  "total_tds": 2143.12,
+  "gross_losses": -9495.2,
+  "total_tds": 2149.89,
   "holdings": {
-    "BIOINR": {
-      "qty": 559.9,
-      "avg_cost": 1.23174546495,
-      "invested": 689.6542858255049,
-      "last_buy_at": "2026-12-06T17:58:31+00:00"
-    },
     "ARBINR": {
       "qty": 59.9,
       "avg_cost": 10.383557184,
@@ -30,6 +24,12 @@
       "avg_cost": 0.0424766407065,
       "invested": 598.92063396165,
       "last_buy_at": "2026-12-17T08:07:59+00:00"
+    },
+    "PEPEINR": {
+      "qty": 1650819.0,
+      "avg_cost": 0.00038427574185000005,
+      "invested": 634.3696958850752,
+      "last_buy_at": "2026-12-17T15:10:43+00:00"
     }
   }
 }

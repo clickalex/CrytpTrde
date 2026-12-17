@@ -1,10 +1,23 @@
 {
-  "cash_inr": 3444.152036139886,
+  "cash_inr": 2207.123956502536,
   "realized_pnl": -4415.828058009692,
-  "total_trades": 728,
+  "total_trades": 730,
   "sell_count": 364,
   "gross_gains": 2840.53,
   "gross_losses": -7256.34,
   "total_tds": 2139.99,
-  "holdings": {}
+  "holdings": {
+    "USDTINR": {
+      "qty": 6.84,
+      "avg_cost": 100.63077023999999,
+      "invested": 688.3144684416,
+      "last_buy_at": "2026-12-17T14:53:53+00:00"
+    },
+    "TRXINR": {
+      "qty": 19.5,
+      "avg_cost": 28.1391595485,
+      "invested": 548.71361119575,
+      "last_buy_at": "2026-12-17T14:53:53+00:00"
+    }
+  }
 }

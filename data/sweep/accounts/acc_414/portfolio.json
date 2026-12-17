@@ -1,22 +1,16 @@
 {
-  "cash_inr": 2286.9708778350896,
-  "realized_pnl": -3630.315604282275,
-  "total_trades": 638,
-  "sell_count": 317,
-  "gross_gains": 4805.47,
-  "gross_losses": -8435.73,
-  "total_tds": 1802.94,
+  "cash_inr": 2259.687566208919,
+  "realized_pnl": -3651.755072769562,
+  "total_trades": 642,
+  "sell_count": 319,
+  "gross_gains": 4806.44,
+  "gross_losses": -8458.14,
+  "total_tds": 1814.08,
   "holdings": {
     "DOTINR": {
       "qty": 9.9896,
       "avg_cost": 56.10706251150001,
       "invested": 560.4871116648804,
-      "last_buy_at": "2026-12-13T14:12:14+00:00"
-    },
-    "CAKEINR": {
-      "qty": 3.88,
-      "avg_cost": 145.05733242,
-      "invested": 562.8224497896,
       "last_buy_at": "2026-12-13T14:12:14+00:00"
     },
     "ORCAINR": {
@@ -25,11 +19,17 @@
       "invested": 584.7901629569999,
       "last_buy_at": "2026-12-17T08:05:50+00:00"
     },
-    "BONKINR": {
-      "qty": 2988918.0,
-      "avg_cost": 0.0001912865955,
-      "invested": 571.739948448669,
-      "last_buy_at": "2026-12-17T08:05:53+00:00"
+    "APEINR": {
+      "qty": 110.19,
+      "avg_cost": 5.121673556999999,
+      "invested": 564.35720924583,
+      "last_buy_at": "2026-12-17T15:08:35+00:00"
+    },
+    "TOSHIINR": {
+      "qty": 86592.0,
+      "avg_cost": 0.006523774256999999,
+      "invested": 564.9066604621439,
+      "last_buy_at": "2026-12-17T15:08:39+00:00"
     }
   }
 }

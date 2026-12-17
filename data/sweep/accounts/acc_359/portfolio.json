@@ -1,18 +1,12 @@
 {
-  "cash_inr": 521.4454755218436,
-  "realized_pnl": -4652.9675146767295,
-  "total_trades": 549,
-  "sell_count": 273,
+  "cash_inr": 543.7322974972437,
+  "realized_pnl": -4659.49910576976,
+  "total_trades": 551,
+  "sell_count": 274,
   "gross_gains": 5129.83,
-  "gross_losses": -9782.79,
-  "total_tds": 2379.32,
+  "gross_losses": -9789.32,
+  "total_tds": 2387.71,
   "holdings": {
-    "ETHINR": {
-      "qty": 0.0058,
-      "avg_cost": 145709.00879535,
-      "invested": 845.1122510130299,
-      "last_buy_at": "2026-12-11T15:57:02+00:00"
-    },
     "ARBINR": {
       "qty": 79.1,
       "avg_cost": 10.383557184,
@@ -24,6 +18,12 @@
       "avg_cost": 1195.9918971,
       "invested": 779.7867169092,
       "last_buy_at": "2026-12-17T08:00:50+00:00"
+    },
+    "SOLINR": {
+      "qty": 0.141,
+      "avg_cost": 5729.784660599999,
+      "invested": 807.8996371445999,
+      "last_buy_at": "2026-12-17T15:03:49+00:00"
     }
   }
 }
