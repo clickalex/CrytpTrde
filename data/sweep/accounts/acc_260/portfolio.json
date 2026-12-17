@@ -1,18 +1,12 @@
 {
-  "cash_inr": 142.2043216848416,
-  "realized_pnl": -5487.980827112581,
-  "total_trades": 441,
-  "sell_count": 219,
+  "cash_inr": 136.32385226204167,
+  "realized_pnl": -5492.263759837981,
+  "total_trades": 443,
+  "sell_count": 220,
   "gross_gains": 4600.63,
-  "gross_losses": -10088.64,
-  "total_tds": 2448.84,
+  "gross_losses": -10092.92,
+  "total_tds": 2454.26,
   "holdings": {
-    "SUIINR": {
-      "qty": 9.4,
-      "avg_cost": 58.105056008999995,
-      "invested": 546.1875264846,
-      "last_buy_at": "2026-12-11T15:49:50+00:00"
-    },
     "BONKINR": {
       "qty": 4260467.0,
       "avg_cost": 0.00018918344444999996,
@@ -24,6 +18,12 @@
       "avg_cost": 8.2453536165e-07,
       "invested": 568.7899994675827,
       "last_buy_at": "2026-12-17T07:51:43+00:00"
+    },
+    "TRBINR": {
+      "qty": 0.441,
+      "avg_cost": 1229.842614,
+      "invested": 542.360592774,
+      "last_buy_at": "2026-12-17T20:13:32+00:00"
     }
   }
 }

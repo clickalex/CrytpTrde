@@ -1,23 +1,17 @@
 {
-  "cash_inr": 516.1304749277775,
-  "realized_pnl": -4478.490821568244,
-  "total_trades": 343,
-  "sell_count": 169,
+  "cash_inr": 503.4879465226277,
+  "realized_pnl": -4491.315351846244,
+  "total_trades": 345,
+  "sell_count": 170,
   "gross_gains": 3927.92,
-  "gross_losses": -8406.44,
-  "total_tds": 1520.56,
+  "gross_losses": -8419.26,
+  "total_tds": 1528.07,
   "holdings": {
     "BONKINR": {
       "qty": 3478239.0,
       "avg_cost": 0.00018708029339999997,
       "invested": 650.7099726353225,
       "last_buy_at": "2026-12-06T08:31:28+00:00"
-    },
-    "RIFINR": {
-      "qty": 203.0,
-      "avg_cost": 3.756628375499999,
-      "invested": 762.5955602264999,
-      "last_buy_at": "2026-12-11T16:00:00+00:00"
     },
     "LINKINR": {
       "qty": 0.93,
@@ -36,6 +30,12 @@
       "avg_cost": 95.24269754999999,
       "invested": 772.4182771304999,
       "last_buy_at": "2026-12-17T08:04:28+00:00"
+    },
+    "PUMPINR": {
+      "qty": 2910.0,
+      "avg_cost": 0.25941867451499995,
+      "invested": 754.9083428386498,
+      "last_buy_at": "2026-12-17T20:26:16+00:00"
     }
   }
 }

@@ -1,28 +1,16 @@
 {
-  "cash_inr": 777.7453582639695,
-  "realized_pnl": -4340.928597252616,
-  "total_trades": 830,
-  "sell_count": 413,
-  "gross_gains": 5676.08,
-  "gross_losses": -10016.94,
-  "total_tds": 2801.38,
+  "cash_inr": 782.7119806545898,
+  "realized_pnl": -4339.677483336916,
+  "total_trades": 834,
+  "sell_count": 415,
+  "gross_gains": 5680.65,
+  "gross_losses": -10020.26,
+  "total_tds": 2812.0,
   "holdings": {
-    "PENGUINR": {
-      "qty": 1530.0,
-      "avg_cost": 0.33327933638999996,
-      "invested": 509.91738467669995,
-      "last_buy_at": "2026-12-14T05:32:11+00:00"
-    },
     "TRBINR": {
       "qty": 0.42,
       "avg_cost": 1195.9918971,
       "invested": 502.316596782,
-      "last_buy_at": "2026-12-17T07:51:19+00:00"
-    },
-    "ORCAINR": {
-      "qty": 5.77,
-      "avg_cost": 95.24269754999999,
-      "invested": 549.5503648634999,
       "last_buy_at": "2026-12-17T07:51:19+00:00"
     },
     "PUMPINR": {
@@ -30,6 +18,18 @@
       "avg_cost": 0.2577862287,
       "invested": 518.150319687,
       "last_buy_at": "2026-12-17T07:51:20+00:00"
+    },
+    "GASINR": {
+      "qty": 5.9,
+      "avg_cost": 88.72292929499999,
+      "invested": 523.4652828405,
+      "last_buy_at": "2026-12-17T20:13:12+00:00"
+    },
+    "POLYXINR": {
+      "qty": 235.1,
+      "avg_cost": 2.2189245077999993,
+      "invested": 521.6691517837799,
+      "last_buy_at": "2026-12-17T20:13:16+00:00"
     }
   }
 }
