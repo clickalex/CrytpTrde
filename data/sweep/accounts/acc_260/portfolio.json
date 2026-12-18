@@ -1,18 +1,12 @@
 {
-  "cash_inr": 128.96621084189167,
-  "realized_pnl": -5524.71211427298,
-  "total_trades": 445,
-  "sell_count": 221,
-  "gross_gains": 4600.63,
+  "cash_inr": 189.8021332542387,
+  "realized_pnl": -5502.452866029425,
+  "total_trades": 447,
+  "sell_count": 222,
+  "gross_gains": 4622.89,
   "gross_losses": -10125.37,
-  "total_tds": 2459.36,
+  "total_tds": 2467.65,
   "holdings": {
-    "BONKINR": {
-      "qty": 4260467.0,
-      "avg_cost": 0.00018918344444999996,
-      "invested": 806.009822025558,
-      "last_buy_at": "2026-12-11T15:49:50+00:00"
-    },
     "BRISEINR": {
       "qty": 689830935.0,
       "avg_cost": 8.2453536165e-07,
@@ -24,6 +18,12 @@
       "avg_cost": 12.8362319085,
       "invested": 512.16565314915,
       "last_buy_at": "2026-12-18T00:06:48+00:00"
+    },
+    "HMSTRINR": {
+      "qty": 76830.0,
+      "avg_cost": 0.009880803932999997,
+      "invested": 759.1421661723898,
+      "last_buy_at": "2026-12-18T18:33:02+00:00"
     }
   }
 }
