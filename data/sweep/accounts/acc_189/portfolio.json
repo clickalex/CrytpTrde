@@ -1,10 +1,29 @@
 {
-  "cash_inr": 3543.3956952301287,
+  "cash_inr": 766.1486276091027,
   "realized_pnl": -4800.0073400324945,
-  "total_trades": 338,
+  "total_trades": 341,
   "sell_count": 169,
   "gross_gains": 2387.82,
   "gross_losses": -7187.83,
   "total_tds": 1656.62,
-  "holdings": {}
+  "holdings": {
+    "ORCAINR": {
+      "qty": 14.64,
+      "avg_cost": 96.76497831,
+      "invested": 1416.6392824584002,
+      "last_buy_at": "2026-12-18T13:18:45+00:00"
+    },
+    "CAKEINR": {
+      "qty": 6.02,
+      "avg_cost": 141.17151048,
+      "invested": 849.8524930896,
+      "last_buy_at": "2026-12-18T13:18:45+00:00"
+    },
+    "HMSTRINR": {
+      "qty": 53196.0,
+      "avg_cost": 0.009601385293499999,
+      "invested": 510.75529207302594,
+      "last_buy_at": "2026-12-18T13:18:45+00:00"
+    }
+  }
 }
