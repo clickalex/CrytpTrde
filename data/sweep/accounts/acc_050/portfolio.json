@@ -1,10 +1,23 @@
 {
-  "cash_inr": 7074.169046094801,
+  "cash_inr": 1770.8056719860012,
   "realized_pnl": -2353.903757449752,
-  "total_trades": 34,
+  "total_trades": 36,
   "sell_count": 17,
   "gross_gains": 113.43,
   "gross_losses": -2467.35,
   "total_tds": 571.92,
-  "holdings": {}
+  "holdings": {
+    "RIFINR": {
+      "qty": 963.0,
+      "avg_cost": 3.669497832,
+      "invested": 3533.726412216,
+      "last_buy_at": "2026-12-20T22:38:06+00:00"
+    },
+    "ORCAINR": {
+      "qty": 17.87,
+      "avg_cost": 99.02836943999999,
+      "invested": 1769.6369618928,
+      "last_buy_at": "2026-12-20T22:38:06+00:00"
+    }
+  }
 }

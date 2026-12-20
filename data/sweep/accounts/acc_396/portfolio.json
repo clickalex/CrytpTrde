@@ -1,17 +1,23 @@
 {
-  "cash_inr": 880.1572471660282,
-  "realized_pnl": -5319.132632547781,
-  "total_trades": 481,
-  "sell_count": 240,
+  "cash_inr": 173.281525117171,
+  "realized_pnl": -5348.204968029781,
+  "total_trades": 484,
+  "sell_count": 241,
   "gross_gains": 3757.32,
-  "gross_losses": -9076.49,
-  "total_tds": 3083.42,
+  "gross_losses": -9105.56,
+  "total_tds": 3090.31,
   "holdings": {
-    "JUPINR": {
-      "qty": 36.0,
-      "avg_cost": 19.925853947999997,
-      "invested": 717.3307421279999,
-      "last_buy_at": "2026-12-20T19:00:42+00:00"
+    "BTCINR": {
+      "qty": 0.00015,
+      "avg_cost": 4637193.784273049,
+      "invested": 695.5790676409573,
+      "last_buy_at": "2026-12-20T22:48:00+00:00"
+    },
+    "SEIINR": {
+      "qty": 226.0,
+      "avg_cost": 3.0648919801499996,
+      "invested": 692.6655875138999,
+      "last_buy_at": "2026-12-20T22:48:00+00:00"
     }
   }
 }
