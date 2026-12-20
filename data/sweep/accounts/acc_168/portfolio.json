@@ -1,10 +1,35 @@
 {
-  "cash_inr": 4869.861425551635,
+  "cash_inr": 1173.19307527173,
   "realized_pnl": -3320.206243326761,
-  "total_trades": 344,
+  "total_trades": 348,
   "sell_count": 172,
   "gross_gains": 4245.19,
   "gross_losses": -7565.35,
   "total_tds": 1809.97,
-  "holdings": {}
+  "holdings": {
+    "GASINR": {
+      "qty": 16.3,
+      "avg_cost": 89.423979645,
+      "invested": 1457.6108682135,
+      "last_buy_at": "2026-12-20T13:47:15+00:00"
+    },
+    "BIOINR": {
+      "qty": 808.5,
+      "avg_cost": 1.2659967820499998,
+      "invested": 1023.5583982874249,
+      "last_buy_at": "2026-12-20T13:47:15+00:00"
+    },
+    "RIFINR": {
+      "qty": 190.0,
+      "avg_cost": 3.7526223734999995,
+      "invested": 712.9982509649999,
+      "last_buy_at": "2026-12-20T13:47:15+00:00"
+    },
+    "POLYXINR": {
+      "qty": 221.2,
+      "avg_cost": 2.27170358415,
+      "invested": 502.50083281397997,
+      "last_buy_at": "2026-12-20T13:47:15+00:00"
+    }
+  }
 }

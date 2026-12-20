@@ -1,23 +1,17 @@
 {
-  "cash_inr": 590.1669794718595,
-  "realized_pnl": -4865.056234704548,
-  "total_trades": 602,
-  "sell_count": 299,
-  "gross_gains": 4768.34,
+  "cash_inr": 590.3111771254595,
+  "realized_pnl": -4820.781567717998,
+  "total_trades": 604,
+  "sell_count": 300,
+  "gross_gains": 4812.61,
   "gross_losses": -9633.33,
-  "total_tds": 2229.8,
+  "total_tds": 2235.35,
   "holdings": {
     "USDTINR": {
       "qty": 6.36,
       "avg_cost": 100.64078524499999,
       "invested": 640.0753941582,
       "last_buy_at": "2026-08-31T07:16:35+00:00"
-    },
-    "SOLINR": {
-      "qty": 0.091,
-      "avg_cost": 5611.50745155,
-      "invested": 510.64717809105,
-      "last_buy_at": "2026-12-18T05:56:43+00:00"
     },
     "FARTCOININR": {
       "qty": 83.37,
@@ -30,6 +24,12 @@
       "avg_cost": 0.0004178260086,
       "invested": 590.149989326898,
       "last_buy_at": "2026-12-19T07:06:16+00:00"
+    },
+    "BNBINR": {
+      "qty": 0.012,
+      "avg_cost": 45768.572850000004,
+      "invested": 549.2228742000001,
+      "last_buy_at": "2026-12-20T13:58:25+00:00"
     }
   }
 }
