@@ -1,18 +1,12 @@
 {
-  "cash_inr": 1248.8887632475898,
-  "realized_pnl": -4615.84866122239,
-  "total_trades": 847,
-  "sell_count": 422,
+  "cash_inr": 1236.64176147655,
+  "realized_pnl": -4615.97275199989,
+  "total_trades": 849,
+  "sell_count": 423,
   "gross_gains": 5317.49,
-  "gross_losses": -9933.24,
-  "total_tds": 2544.31,
+  "gross_losses": -9933.36,
+  "total_tds": 2549.54,
   "holdings": {
-    "SEIINR": {
-      "qty": 170.0,
-      "avg_cost": 3.0770101362000006,
-      "invested": 523.0917231540001,
-      "last_buy_at": "2026-12-17T15:06:56+00:00"
-    },
     "PUMPINR": {
       "qty": 1869.0,
       "avg_cost": 0.28578818268000006,
@@ -24,6 +18,12 @@
       "avg_cost": 13.613396296500001,
       "invested": 533.6451348228001,
       "last_buy_at": "2026-12-20T14:01:17+00:00"
+    },
+    "XDBINR": {
+      "qty": 138784.6,
+      "avg_cost": 0.003818721406499999,
+      "invested": 529.9797229125398,
+      "last_buy_at": "2026-12-20T19:00:39+00:00"
     }
   }
 }

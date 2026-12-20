@@ -1,23 +1,23 @@
 {
-  "cash_inr": 1085.226407141208,
-  "realized_pnl": -5096.155733490239,
-  "total_trades": 670,
-  "sell_count": 334,
+  "cash_inr": 1073.4283610640111,
+  "realized_pnl": -5096.324423953064,
+  "total_trades": 672,
+  "sell_count": 335,
   "gross_gains": 4641.46,
-  "gross_losses": -9737.66,
-  "total_tds": 2384.94,
+  "gross_losses": -9737.83,
+  "total_tds": 2392.06,
   "holdings": {
-    "SEIINR": {
-      "qty": 231.1,
-      "avg_cost": 3.0770101362,
-      "invested": 711.09704247582,
-      "last_buy_at": "2026-12-17T15:16:03+00:00"
-    },
     "SUSHIINR": {
       "qty": 55.2,
       "avg_cost": 13.0886100345,
       "invested": 722.4912739044,
       "last_buy_at": "2026-12-19T07:17:03+00:00"
+    },
+    "TOKENINR": {
+      "qty": 7268.9505,
+      "avg_cost": 0.09844749914999999,
+      "invested": 715.609998170142,
+      "last_buy_at": "2026-12-20T19:05:38+00:00"
     }
   }
 }
