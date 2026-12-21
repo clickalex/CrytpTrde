@@ -1,18 +1,12 @@
 {
-  "cash_inr": 242.03540040862163,
-  "realized_pnl": -4982.675023489388,
-  "total_trades": 145,
-  "sell_count": 70,
+  "cash_inr": 202.93279412666902,
+  "realized_pnl": -5124.99015907477,
+  "total_trades": 149,
+  "sell_count": 72,
   "gross_gains": 1069.29,
-  "gross_losses": -6051.97,
-  "total_tds": 938.72,
+  "gross_losses": -6194.29,
+  "total_tds": 953.8,
   "holdings": {
-    "USDTINR": {
-      "qty": 6.75,
-      "avg_cost": 104.005826925,
-      "invested": 702.0393317437499,
-      "last_buy_at": "2026-12-03T14:15:00+00:00"
-    },
     "ADAINR": {
       "qty": 42.1,
       "avg_cost": 12.925365453000001,
@@ -25,17 +19,23 @@
       "invested": 678.3798597955879,
       "last_buy_at": "2026-12-11T16:07:26+00:00"
     },
-    "TOKENINR": {
-      "qty": 9615.6835,
-      "avg_cost": 0.09844749915,
-      "invested": 946.639993192919,
-      "last_buy_at": "2026-12-20T19:05:51+00:00"
-    },
     "CHILLGUYINR": {
       "qty": 1397.0,
       "avg_cost": 0.6910353449999999,
       "invested": 965.3763769649997,
       "last_buy_at": "2026-12-21T09:39:45+00:00"
+    },
+    "TRXINR": {
+      "qty": 25.9,
+      "avg_cost": 27.7485743535,
+      "invested": 718.68807575565,
+      "last_buy_at": "2026-12-21T19:41:59+00:00"
+    },
+    "BRISEINR": {
+      "qty": 1002081934.0,
+      "avg_cost": 8.100136044000001e-07,
+      "invested": 811.6999992634629,
+      "last_buy_at": "2026-12-21T19:42:01+00:00"
     }
   }
 }

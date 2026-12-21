@@ -1,18 +1,12 @@
 {
-  "cash_inr": 1229.2260856466573,
-  "realized_pnl": -4371.705539446113,
-  "total_trades": 853,
-  "sell_count": 425,
+  "cash_inr": 1021.1948758340557,
+  "realized_pnl": -4409.511149709288,
+  "total_trades": 855,
+  "sell_count": 426,
   "gross_gains": 5759.67,
-  "gross_losses": -10131.3,
-  "total_tds": 2862.96,
+  "gross_losses": -10169.11,
+  "total_tds": 2867.74,
   "holdings": {
-    "SEIINR": {
-      "qty": 164.7,
-      "avg_cost": 3.1289880121499993,
-      "invested": 515.3443256011049,
-      "last_buy_at": "2026-12-18T18:32:46+00:00"
-    },
     "BONKINR": {
       "qty": 2602171.0,
       "avg_cost": 0.00019779634875,
@@ -24,6 +18,12 @@
       "avg_cost": 28.429594693499997,
       "invested": 506.04678554429995,
       "last_buy_at": "2026-12-19T13:48:21+00:00"
+    },
+    "PEPEINR": {
+      "qty": 1764261.0,
+      "avg_cost": 0.00038587814265,
+      "invested": 680.7897578298316,
+      "last_buy_at": "2026-12-21T19:28:59+00:00"
     }
   }
 }

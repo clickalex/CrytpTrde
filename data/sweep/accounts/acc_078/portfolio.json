@@ -1,29 +1,41 @@
 {
-  "cash_inr": 3929.464241245651,
-  "realized_pnl": -3250.361110179102,
-  "total_trades": 149,
-  "sell_count": 73,
+  "cash_inr": 2245.9573889416947,
+  "realized_pnl": -3332.038249826652,
+  "total_trades": 155,
+  "sell_count": 75,
   "gross_gains": 457.38,
-  "gross_losses": -3707.78,
-  "total_tds": 906.83,
+  "gross_losses": -3789.46,
+  "total_tds": 919.37,
   "holdings": {
-    "TRBINR": {
-      "qty": 0.616,
-      "avg_cost": 1176.1621872,
-      "invested": 724.5159073152,
-      "last_buy_at": "2026-12-21T09:21:28+00:00"
-    },
     "TRXINR": {
       "qty": 21.0,
       "avg_cost": 27.5462712525,
       "invested": 578.4716963024999,
       "last_buy_at": "2026-12-21T09:21:28+00:00"
     },
-    "ORCAINR": {
-      "qty": 6.19,
-      "avg_cost": 98.60773922999998,
-      "invested": 610.3819058336999,
-      "last_buy_at": "2026-12-21T09:21:28+00:00"
+    "ONDOINR": {
+      "qty": 50.8,
+      "avg_cost": 15.460163218499998,
+      "invested": 785.3762914997999,
+      "last_buy_at": "2026-12-21T19:19:55+00:00"
+    },
+    "PYTHINR": {
+      "qty": 215.5,
+      "avg_cost": 4.0690965315,
+      "invested": 876.8903025382499,
+      "last_buy_at": "2026-12-21T19:19:55+00:00"
+    },
+    "BOMEINR": {
+      "qty": 16878.0,
+      "avg_cost": 0.041566276751999996,
+      "invested": 701.5556190202559,
+      "last_buy_at": "2026-12-21T19:19:55+00:00"
+    },
+    "RIFINR": {
+      "qty": 159.0,
+      "avg_cost": 3.5242802595000002,
+      "invested": 560.3605612605,
+      "last_buy_at": "2026-12-21T19:19:55+00:00"
     }
   }
 }

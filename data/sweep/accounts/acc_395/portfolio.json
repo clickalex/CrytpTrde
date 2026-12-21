@@ -1,18 +1,12 @@
 {
-  "cash_inr": 1196.55780532578,
-  "realized_pnl": -4682.141381498149,
-  "total_trades": 853,
-  "sell_count": 425,
+  "cash_inr": 1169.8887724375822,
+  "realized_pnl": -4736.778726106639,
+  "total_trades": 855,
+  "sell_count": 426,
   "gross_gains": 5317.49,
-  "gross_losses": -9999.53,
-  "total_tds": 2559.52,
+  "gross_losses": -10054.17,
+  "total_tds": 2564.32,
   "holdings": {
-    "PUMPINR": {
-      "qty": 1869.0,
-      "avg_cost": 0.28578818268000006,
-      "invested": 534.1381134289201,
-      "last_buy_at": "2026-12-19T07:09:30+00:00"
-    },
     "DOGEINR": {
       "qty": 107.0,
       "avg_cost": 4.81070765175,
@@ -24,6 +18,12 @@
       "avg_cost": 0.00039439089689999996,
       "invested": 512.8099188214002,
       "last_buy_at": "2026-12-21T09:35:11+00:00"
+    },
+    "TOKENINR": {
+      "qty": 5489.2414,
+      "avg_cost": 0.0913368456,
+      "invested": 501.3699942129278,
+      "last_buy_at": "2026-12-21T19:36:33+00:00"
     }
   }
 }

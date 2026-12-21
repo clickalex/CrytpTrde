@@ -1,17 +1,29 @@
 {
-  "cash_inr": 1334.8210361312713,
-  "realized_pnl": -2672.7776954963692,
-  "total_trades": 23,
-  "sell_count": 11,
+  "cash_inr": 209.72477909487145,
+  "realized_pnl": -3011.375578044568,
+  "total_trades": 27,
+  "sell_count": 12,
   "gross_gains": 118.44,
-  "gross_losses": -2791.21,
-  "total_tds": 655.76,
+  "gross_losses": -3129.81,
+  "total_tds": 705.79,
   "holdings": {
-    "ORCAINR": {
-      "qty": 54.12,
-      "avg_cost": 98.60773922999998,
-      "invested": 5336.650847127598,
-      "last_buy_at": "2026-12-21T09:18:16+00:00"
+    "TRBINR": {
+      "qty": 0.944,
+      "avg_cost": 1131.0946647,
+      "invested": 1067.7533634768,
+      "last_buy_at": "2026-12-21T19:16:12+00:00"
+    },
+    "RIFINR": {
+      "qty": 1183.0,
+      "avg_cost": 3.5242802595,
+      "invested": 4169.2235469885,
+      "last_buy_at": "2026-12-21T19:16:12+00:00"
+    },
+    "CHRINR": {
+      "qty": 781.0,
+      "avg_cost": 1.0706040344999999,
+      "invested": 836.1417509444999,
+      "last_buy_at": "2026-12-21T19:16:12+00:00"
     }
   }
 }

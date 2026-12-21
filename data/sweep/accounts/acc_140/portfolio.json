@@ -1,23 +1,29 @@
 {
-  "cash_inr": 895.7304271881071,
-  "realized_pnl": -3631.3508365641983,
-  "total_trades": 138,
-  "sell_count": 68,
+  "cash_inr": 467.4678974344374,
+  "realized_pnl": -3794.4565723352775,
+  "total_trades": 141,
+  "sell_count": 69,
   "gross_gains": 5741.4,
-  "gross_losses": -9372.77,
-  "total_tds": 2246.15,
+  "gross_losses": -9535.88,
+  "total_tds": 2267.77,
   "holdings": {
-    "BIOINR": {
-      "qty": 1870.6,
-      "avg_cost": 1.2417604699499998,
-      "invested": 2322.8371350884695,
-      "last_buy_at": "2026-12-20T18:47:56+00:00"
-    },
     "ONEINR": {
       "qty": 10476.5,
       "avg_cost": 0.086279268075,
       "invested": 903.9047519877374,
       "last_buy_at": "2026-12-21T09:24:10+00:00"
+    },
+    "NEARINR": {
+      "qty": 3.2,
+      "avg_cost": 217.72620870000003,
+      "invested": 696.7238678400001,
+      "last_buy_at": "2026-12-21T19:23:05+00:00"
+    },
+    "BOMEINR": {
+      "qty": 44980.0,
+      "avg_cost": 0.041566276751999996,
+      "invested": 1869.65112830496,
+      "last_buy_at": "2026-12-21T19:23:05+00:00"
     }
   }
 }
