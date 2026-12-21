@@ -1,23 +1,29 @@
 {
-  "cash_inr": 1378.928762474038,
-  "realized_pnl": -4382.8209718680455,
-  "total_trades": 430,
-  "sell_count": 214,
+  "cash_inr": 812.5743696013035,
+  "realized_pnl": -4430.33542678989,
+  "total_trades": 435,
+  "sell_count": 216,
   "gross_gains": 3604.2,
-  "gross_losses": -7987.06,
-  "total_tds": 2747.52,
+  "gross_losses": -8034.57,
+  "total_tds": 2761.97,
   "holdings": {
-    "BIOINR": {
-      "qty": 465.3,
-      "avg_cost": 1.2308441145,
-      "invested": 572.71176647685,
-      "last_buy_at": "2026-12-20T22:41:38+00:00"
+    "USDTINR": {
+      "qty": 5.55,
+      "avg_cost": 99.29877457499998,
+      "invested": 551.1081988912499,
+      "last_buy_at": "2026-12-21T09:25:37+00:00"
     },
-    "ORCAINR": {
-      "qty": 9.27,
-      "avg_cost": 99.02836943999999,
-      "invested": 917.9929847087999,
-      "last_buy_at": "2026-12-20T22:41:38+00:00"
+    "PUMPINR": {
+      "qty": 3282.0,
+      "avg_cost": 0.275002022295,
+      "invested": 902.55663717219,
+      "last_buy_at": "2026-12-21T09:25:37+00:00"
+    },
+    "PENGUINR": {
+      "qty": 1655.0,
+      "avg_cost": 0.32715015332999997,
+      "invested": 541.43350376115,
+      "last_buy_at": "2026-12-21T09:25:37+00:00"
     }
   }
 }

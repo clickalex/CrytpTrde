@@ -1,23 +1,17 @@
 {
-  "cash_inr": 543.5698026439527,
-  "realized_pnl": -4896.326215042428,
-  "total_trades": 610,
-  "sell_count": 303,
+  "cash_inr": 540.3405616476028,
+  "realized_pnl": -4918.292897218428,
+  "total_trades": 612,
+  "sell_count": 304,
   "gross_gains": 4812.61,
-  "gross_losses": -9708.87,
-  "total_tds": 2251.82,
+  "gross_losses": -9730.84,
+  "total_tds": 2257.1,
   "holdings": {
     "USDTINR": {
       "qty": 6.36,
       "avg_cost": 100.64078524499999,
       "invested": 640.0753941582,
       "last_buy_at": "2026-08-31T07:16:35+00:00"
-    },
-    "BNBINR": {
-      "qty": 0.012,
-      "avg_cost": 45768.572850000004,
-      "invested": 549.2228742000001,
-      "last_buy_at": "2026-12-20T13:58:25+00:00"
     },
     "SHIBINR": {
       "qty": 1778878.0,
@@ -30,6 +24,12 @@
       "avg_cost": 0.009457169221499999,
       "invested": 543.5508010057124,
       "last_buy_at": "2026-12-20T22:46:39+00:00"
+    },
+    "XRPINR": {
+      "qty": 6.9,
+      "avg_cost": 76.11704250149998,
+      "invested": 525.2075932603499,
+      "last_buy_at": "2026-12-21T09:33:13+00:00"
     }
   }
 }
