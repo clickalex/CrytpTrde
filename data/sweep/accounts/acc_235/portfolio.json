@@ -1,23 +1,17 @@
 {
-  "cash_inr": 1338.6694058373514,
-  "realized_pnl": -4239.830586957043,
-  "total_trades": 413,
-  "sell_count": 204,
+  "cash_inr": 1374.702681692934,
+  "realized_pnl": -4277.377044480366,
+  "total_trades": 415,
+  "sell_count": 205,
   "gross_gains": 2709.2,
-  "gross_losses": -6949.04,
-  "total_tds": 1348.2,
+  "gross_losses": -6986.59,
+  "total_tds": 1354.52,
   "holdings": {
     "SUSHIINR": {
       "qty": 54.7,
       "avg_cost": 12.451655716499998,
       "invested": 681.1055676925499,
       "last_buy_at": "2026-12-18T13:22:17+00:00"
-    },
-    "BRISEINR": {
-      "qty": 810835774.0,
-      "avg_cost": 8.251362619499999e-07,
-      "invested": 669.0499996136949,
-      "last_buy_at": "2026-12-20T18:52:55+00:00"
     },
     "BTCINR": {
       "qty": 0.00013,
@@ -36,6 +30,12 @@
       "avg_cost": 4.0623864781500005,
       "invested": 573.202732066965,
       "last_buy_at": "2026-12-22T09:33:22+00:00"
+    },
+    "TOSHIINR": {
+      "qty": 96232.0,
+      "avg_cost": 0.006122172556499999,
+      "invested": 589.148909457108,
+      "last_buy_at": "2026-12-22T17:13:17+00:00"
     }
   }
 }

@@ -1,11 +1,11 @@
 {
-  "cash_inr": 515.3385933285903,
-  "realized_pnl": -4600.446172871306,
-  "total_trades": 716,
-  "sell_count": 356,
+  "cash_inr": 754.3480211513465,
+  "realized_pnl": -4635.772814283086,
+  "total_trades": 719,
+  "sell_count": 358,
   "gross_gains": 5658.51,
-  "gross_losses": -10258.96,
-  "total_tds": 2690.44,
+  "gross_losses": -10294.29,
+  "total_tds": 2700.48,
   "holdings": {
     "TRXINR": {
       "qty": 23.2,
@@ -13,23 +13,17 @@
       "invested": 639.7008329711999,
       "last_buy_at": "2026-12-06T17:52:18+00:00"
     },
-    "LINKINR": {
-      "qty": 0.66,
-      "avg_cost": 763.874476365,
-      "invested": 504.15715440089997,
-      "last_buy_at": "2026-12-21T19:34:46+00:00"
-    },
-    "APEINR": {
-      "qty": 109.51,
-      "avg_cost": 4.881313436999999,
-      "invested": 534.5526344858699,
-      "last_buy_at": "2026-12-21T19:34:46+00:00"
-    },
     "PEPEINR": {
       "qty": 1335473.0,
       "avg_cost": 0.00038587814265000003,
       "invested": 515.3298407992235,
       "last_buy_at": "2026-12-21T19:34:46+00:00"
+    },
+    "BONKINR": {
+      "qty": 4045111.0,
+      "avg_cost": 0.00018647939309999998,
+      "invested": 754.329844302134,
+      "last_buy_at": "2026-12-22T17:19:20+00:00"
     }
   }
 }

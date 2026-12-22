@@ -1,29 +1,17 @@
 {
-  "cash_inr": 1214.8106854107987,
-  "realized_pnl": -3750.1877248115657,
-  "total_trades": 582,
-  "sell_count": 288,
+  "cash_inr": 1529.041396615969,
+  "realized_pnl": -3809.9325861012526,
+  "total_trades": 585,
+  "sell_count": 290,
   "gross_gains": 5465.05,
-  "gross_losses": -9215.25,
-  "total_tds": 1872.29,
+  "gross_losses": -9274.99,
+  "total_tds": 1882.09,
   "holdings": {
     "SOLINR": {
       "qty": 0.091,
       "avg_cost": 5688.5228400000005,
       "invested": 517.65557844,
       "last_buy_at": "2026-12-17T08:11:46+00:00"
-    },
-    "BOMEINR": {
-      "qty": 12278.0,
-      "avg_cost": 0.04247664070649999,
-      "invested": 521.528194594407,
-      "last_buy_at": "2026-12-17T08:11:49+00:00"
-    },
-    "PUMPINR": {
-      "qty": 1995.0,
-      "avg_cost": 0.25941867451499995,
-      "invested": 517.540255657425,
-      "last_buy_at": "2026-12-17T20:33:25+00:00"
     },
     "TRXINR": {
       "qty": 19.4,
@@ -42,6 +30,12 @@
       "avg_cost": 0.0001906856952,
       "invested": 520.6198100054952,
       "last_buy_at": "2026-12-22T09:50:29+00:00"
+    },
+    "SHIBINR": {
+      "qty": 2126448.0,
+      "avg_cost": 0.00030816170385,
+      "invested": 655.2898388284248,
+      "last_buy_at": "2026-12-22T17:25:06+00:00"
     }
   }
 }
