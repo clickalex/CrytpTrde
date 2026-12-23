@@ -1,18 +1,12 @@
 {
-  "cash_inr": 987.579421587607,
-  "realized_pnl": -4971.752351936533,
-  "total_trades": 249,
-  "sell_count": 123,
+  "cash_inr": 936.9512042181575,
+  "realized_pnl": -5064.966451778682,
+  "total_trades": 252,
+  "sell_count": 124,
   "gross_gains": 1644.67,
-  "gross_losses": -6616.44,
-  "total_tds": 1031.55,
+  "gross_losses": -6709.65,
+  "total_tds": 1047.87,
   "holdings": {
-    "USDTINR": {
-      "qty": 16.67,
-      "avg_cost": 103.37488160999999,
-      "invested": 1723.2592764387,
-      "last_buy_at": "2026-12-07T16:05:57+00:00"
-    },
     "BTCINR": {
       "qty": 0.00014,
       "avg_cost": 4482395.156939699,
@@ -24,6 +18,18 @@
       "avg_cost": 0.041566276752,
       "invested": 658.326691198176,
       "last_buy_at": "2026-12-21T19:26:00+00:00"
+    },
+    "ORCAINR": {
+      "qty": 11.1,
+      "avg_cost": 93.690371775,
+      "invested": 1039.9631267025,
+      "last_buy_at": "2026-12-23T02:55:01+00:00"
+    },
+    "ALTINR": {
+      "qty": 1667.0,
+      "avg_cost": 0.37456118699999996,
+      "invested": 624.3934987289999,
+      "last_buy_at": "2026-12-23T02:55:01+00:00"
     }
   }
 }
