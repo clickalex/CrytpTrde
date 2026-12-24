@@ -1,11 +1,11 @@
 {
-  "cash_inr": 2163.952158453956,
-  "realized_pnl": -3377.7664024117203,
-  "total_trades": 263,
-  "sell_count": 129,
-  "gross_gains": 3418.65,
+  "cash_inr": 1901.4654917788266,
+  "realized_pnl": -3369.71336605422,
+  "total_trades": 265,
+  "sell_count": 130,
+  "gross_gains": 3426.7,
   "gross_losses": -6796.42,
-  "total_tds": 1533.19,
+  "total_tds": 1538.78,
   "holdings": {
     "ADAINR": {
       "qty": 52.1,
@@ -19,12 +19,6 @@
       "invested": 568.08703746795,
       "last_buy_at": "2026-12-22T17:09:15+00:00"
     },
-    "GASINR": {
-      "qty": 6.7,
-      "avg_cost": 82.08298097999999,
-      "invested": 549.9559725659999,
-      "last_buy_at": "2026-12-22T17:09:15+00:00"
-    },
     "ALTINR": {
       "qty": 1506.0,
       "avg_cost": 0.3671500833,
@@ -36,6 +30,12 @@
       "avg_cost": 0.04040253317100001,
       "invested": 600.5432530537441,
       "last_buy_at": "2026-12-23T02:51:08+00:00"
+    },
+    "TOKENINR": {
+      "qty": 8484.766,
+      "avg_cost": 0.09604389794999998,
+      "invested": 814.9099998336295,
+      "last_buy_at": "2026-12-24T03:42:47+00:00"
     }
   }
 }

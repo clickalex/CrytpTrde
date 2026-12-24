@@ -1,10 +1,17 @@
 {
-  "cash_inr": 1632.0683306576861,
+  "cash_inr": 653.2027434581861,
   "realized_pnl": -5680.562296714459,
-  "total_trades": 302,
+  "total_trades": 303,
   "sell_count": 151,
   "gross_gains": 3659.8,
   "gross_losses": -9340.41,
   "total_tds": 2687.4,
-  "holdings": {}
+  "holdings": {
+    "ALTINR": {
+      "qty": 2542.0,
+      "avg_cost": 0.38507694225,
+      "invested": 978.8655871995,
+      "last_buy_at": "2026-12-24T03:43:02+00:00"
+    }
+  }
 }

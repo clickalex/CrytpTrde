@@ -1,11 +1,11 @@
 {
-  "cash_inr": 2804.0551890275938,
-  "realized_pnl": -3584.448884827806,
-  "total_trades": 427,
-  "sell_count": 212,
-  "gross_gains": 3060.65,
+  "cash_inr": 2385.6496117340994,
+  "realized_pnl": -3556.822163951922,
+  "total_trades": 430,
+  "sell_count": 213,
+  "gross_gains": 3088.28,
   "gross_losses": -6645.09,
-  "total_tds": 1780.42,
+  "total_tds": 1787.89,
   "holdings": {
     "CAKEINR": {
       "qty": 3.83,
@@ -13,17 +13,23 @@
       "invested": 538.04021976705,
       "last_buy_at": "2026-12-21T19:24:24+00:00"
     },
-    "BOMEINR": {
-      "qty": 17784.0,
-      "avg_cost": 0.040402533171,
-      "invested": 718.5186499130641,
-      "last_buy_at": "2026-12-23T02:52:38+00:00"
-    },
     "RIFINR": {
       "qty": 165.0,
       "avg_cost": 3.482217238499999,
       "invested": 574.5658443524999,
       "last_buy_at": "2026-12-23T02:52:38+00:00"
+    },
+    "ALTINR": {
+      "qty": 1456.0,
+      "avg_cost": 0.38507694225000005,
+      "invested": 560.672027916,
+      "last_buy_at": "2026-12-24T03:44:06+00:00"
+    },
+    "TOKENINR": {
+      "qty": 6209.7646,
+      "avg_cost": 0.09604389795,
+      "invested": 596.4099975359226,
+      "last_buy_at": "2026-12-24T03:44:08+00:00"
     }
   }
 }

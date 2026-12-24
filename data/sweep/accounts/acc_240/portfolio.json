@@ -1,10 +1,17 @@
 {
-  "cash_inr": 1570.8835575865255,
+  "cash_inr": 942.5336075970139,
   "realized_pnl": -5888.766497636383,
-  "total_trades": 652,
+  "total_trades": 653,
   "sell_count": 326,
   "gross_gains": 1920.29,
   "gross_losses": -7809.05,
   "total_tds": 2540.35,
-  "holdings": {}
+  "holdings": {
+    "XDBINR": {
+      "qty": 174425.5,
+      "avg_cost": 0.0036023972984999993,
+      "invested": 628.3499499895116,
+      "last_buy_at": "2026-12-24T03:49:22+00:00"
+    }
+  }
 }
