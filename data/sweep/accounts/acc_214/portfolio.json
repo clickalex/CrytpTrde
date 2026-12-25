@@ -1,23 +1,29 @@
 {
-  "cash_inr": 2797.50031659865,
-  "realized_pnl": -4252.444346878436,
-  "total_trades": 552,
-  "sell_count": 275,
-  "gross_gains": 3528.56,
+  "cash_inr": 2144.4355187375977,
+  "realized_pnl": -4243.012488131635,
+  "total_trades": 555,
+  "sell_count": 276,
+  "gross_gains": 3537.99,
   "gross_losses": -7781.04,
-  "total_tds": 1863.98,
+  "total_tds": 1869.57,
   "holdings": {
-    "SUIINR": {
-      "qty": 9.8,
-      "avg_cost": 56.039961978,
-      "invested": 549.1916273844,
-      "last_buy_at": "2026-12-21T19:26:52+00:00"
-    },
     "ORCAINR": {
       "qty": 5.59,
       "avg_cost": 96.04389795,
       "invested": 536.8853895405,
       "last_buy_at": "2026-12-23T18:22:52+00:00"
+    },
+    "BRISEINR": {
+      "qty": 796637720.0,
+      "avg_cost": 8.411602699499999e-07,
+      "invested": 670.0999996075525,
+      "last_buy_at": "2026-12-24T23:53:38+00:00"
+    },
+    "POLYXINR": {
+      "qty": 237.0,
+      "avg_cost": 2.2615884290999997,
+      "invested": 535.9964576967,
+      "last_buy_at": "2026-12-24T23:53:38+00:00"
     }
   }
 }
