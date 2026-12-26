@@ -1,23 +1,17 @@
 {
-  "cash_inr": 4621.927129114014,
-  "realized_pnl": -2349.1121471048955,
-  "total_trades": 376,
-  "sell_count": 186,
+  "cash_inr": 4595.363628502874,
+  "realized_pnl": -2375.6167739248153,
+  "total_trades": 378,
+  "sell_count": 187,
   "gross_gains": 2814.4,
-  "gross_losses": -5163.49,
-  "total_tds": 968.84,
+  "gross_losses": -5189.99,
+  "total_tds": 973.73,
   "holdings": {
     "PEPEINR": {
       "qty": 1334307.0,
       "avg_cost": 0.0003858781426499999,
       "invested": 514.8799068848934,
       "last_buy_at": "2026-12-21T19:36:27+00:00"
-    },
-    "APEINR": {
-      "qty": 102.88,
-      "avg_cost": 5.0044979985,
-      "invested": 514.86275408568,
-      "last_buy_at": "2026-12-23T03:10:28+00:00"
     },
     "DOTINR": {
       "qty": 9.3925,
@@ -30,6 +24,12 @@
       "avg_cost": 0.006632937811500001,
       "invested": 513.5353112419531,
       "last_buy_at": "2026-12-26T07:41:59+00:00"
+    },
+    "ARBINR": {
+      "qty": 49.3,
+      "avg_cost": 10.345500164999999,
+      "invested": 510.03315813449996,
+      "last_buy_at": "2026-12-26T19:16:06+00:00"
     }
   }
 }

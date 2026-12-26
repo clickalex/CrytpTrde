@@ -1,18 +1,12 @@
 {
-  "cash_inr": 146.41548584322197,
-  "realized_pnl": -5657.7371767484665,
-  "total_trades": 461,
-  "sell_count": 229,
+  "cash_inr": 135.199503806292,
+  "realized_pnl": -5686.671222609131,
+  "total_trades": 463,
+  "sell_count": 230,
   "gross_gains": 4626.91,
-  "gross_losses": -10284.68,
-  "total_tds": 2511.08,
+  "gross_losses": -10313.61,
+  "total_tds": 2516.42,
   "holdings": {
-    "APEINR": {
-      "qty": 112.31,
-      "avg_cost": 5.004497998499999,
-      "invested": 562.0551702115349,
-      "last_buy_at": "2026-12-23T03:00:01+00:00"
-    },
     "DOGEINR": {
       "qty": 108.0,
       "avg_cost": 4.977958235249999,
@@ -24,6 +18,12 @@
       "avg_cost": 3.042558519,
       "invested": 585.0840032037,
       "last_buy_at": "2026-12-25T20:56:08+00:00"
+    },
+    "ARBINR": {
+      "qty": 52.1,
+      "avg_cost": 10.345500165,
+      "invested": 539.0005585965,
+      "last_buy_at": "2026-12-26T19:10:10+00:00"
     }
   }
 }

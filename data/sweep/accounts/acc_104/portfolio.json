@@ -1,10 +1,23 @@
 {
-  "cash_inr": 2853.8730777620995,
+  "cash_inr": 1398.8184894998246,
   "realized_pnl": -5415.449060452846,
-  "total_trades": 258,
+  "total_trades": 260,
   "sell_count": 129,
   "gross_gains": 867.34,
   "gross_losses": -6282.83,
   "total_tds": 1730.69,
-  "holdings": {}
+  "holdings": {
+    "CHILLGUYINR": {
+      "qty": 1214.0,
+      "avg_cost": 0.7048560519,
+      "invested": 855.6952470066,
+      "last_buy_at": "2026-12-26T19:03:13+00:00"
+    },
+    "BIOINR": {
+      "qty": 488.5,
+      "avg_cost": 1.2269382625499998,
+      "invested": 599.359341255675,
+      "last_buy_at": "2026-12-26T19:03:13+00:00"
+    }
+  }
 }

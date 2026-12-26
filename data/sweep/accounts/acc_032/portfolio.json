@@ -1,10 +1,17 @@
 {
-  "cash_inr": 7939.145726258706,
+  "cash_inr": 5558.498917718706,
   "realized_pnl": -1442.698099520763,
-  "total_trades": 60,
+  "total_trades": 61,
   "sell_count": 30,
   "gross_gains": 832.61,
   "gross_losses": -2275.32,
   "total_tds": 618.16,
-  "holdings": {}
+  "holdings": {
+    "RIFINR": {
+      "qty": 710.0,
+      "avg_cost": 3.353023674,
+      "invested": 2380.64680854,
+      "last_buy_at": "2026-12-26T19:00:00+00:00"
+    }
+  }
 }
