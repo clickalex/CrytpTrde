@@ -1,10 +1,29 @@
 {
-  "cash_inr": 4006.472890889178,
+  "cash_inr": 1383.4748792051282,
   "realized_pnl": -4132.7857249773715,
-  "total_trades": 296,
+  "total_trades": 299,
   "sell_count": 148,
   "gross_gains": 2581.03,
   "gross_losses": -6713.85,
   "total_tds": 1860.81,
-  "holdings": {}
+  "holdings": {
+    "CHRINR": {
+      "qty": 1051.0,
+      "avg_cost": 1.14281222055,
+      "invested": 1201.0956437980499,
+      "last_buy_at": "2026-12-26T07:34:08+00:00"
+    },
+    "GASINR": {
+      "qty": 9.2,
+      "avg_cost": 90.57570522,
+      "invested": 833.2964880239999,
+      "last_buy_at": "2026-12-26T07:34:08+00:00"
+    },
+    "RIFINR": {
+      "qty": 172.0,
+      "avg_cost": 3.4221272084999996,
+      "invested": 588.6058798619999,
+      "last_buy_at": "2026-12-26T07:34:08+00:00"
+    }
+  }
 }
