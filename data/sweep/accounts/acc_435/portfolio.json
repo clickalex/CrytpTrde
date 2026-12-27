@@ -1,18 +1,12 @@
 {
-  "cash_inr": 1217.0100648972063,
-  "realized_pnl": -4558.31407309222,
-  "total_trades": 672,
-  "sell_count": 334,
+  "cash_inr": 1210.0285795997465,
+  "realized_pnl": -4596.137196456191,
+  "total_trades": 674,
+  "sell_count": 335,
   "gross_gains": 4054.69,
-  "gross_losses": -8613.05,
-  "total_tds": 2073.63,
+  "gross_losses": -8650.87,
+  "total_tds": 2078.79,
   "holdings": {
-    "PEPEINR": {
-      "qty": 1403835.0,
-      "avg_cost": 0.0003943908968999999,
-      "invested": 553.6597447496114,
-      "last_buy_at": "2026-12-21T09:36:54+00:00"
-    },
     "JUPINR": {
       "qty": 28.8,
       "avg_cost": 18.6930068325,
@@ -30,6 +24,12 @@
       "avg_cost": 55.024440471000005,
       "invested": 521.5656663365148,
       "last_buy_at": "2026-12-24T19:29:49+00:00"
+    },
+    "ARBINR": {
+      "qty": 50.6,
+      "avg_cost": 10.2303276075,
+      "invested": 517.6545769395,
+      "last_buy_at": "2026-12-27T02:58:51+00:00"
     }
   }
 }
