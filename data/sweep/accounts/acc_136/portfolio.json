@@ -1,18 +1,12 @@
 {
-  "cash_inr": 1965.5762779700665,
-  "realized_pnl": -3727.1842405014804,
-  "total_trades": 247,
-  "sell_count": 122,
+  "cash_inr": 1956.1653168633648,
+  "realized_pnl": -3831.005988732256,
+  "total_trades": 250,
+  "sell_count": 123,
   "gross_gains": 2721.69,
-  "gross_losses": -6448.89,
-  "total_tds": 1382.11,
+  "gross_losses": -6552.71,
+  "total_tds": 1396.34,
   "holdings": {
-    "BRISEINR": {
-      "qty": 1813875493.0,
-      "avg_cost": 8.411602699499999e-07,
-      "invested": 1525.7599993475692,
-      "last_buy_at": "2026-12-24T23:48:14+00:00"
-    },
     "ORCAINR": {
       "qty": 8.09,
       "avg_cost": 101.782495815,
@@ -24,6 +18,18 @@
       "avg_cost": 9.844749915,
       "invested": 575.9178700274999,
       "last_buy_at": "2026-12-28T02:19:05+00:00"
+    },
+    "FILINR": {
+      "qty": 14.43,
+      "avg_cost": 40.84119039000001,
+      "invested": 589.3383773277001,
+      "last_buy_at": "2026-12-28T21:04:19+00:00"
+    },
+    "GASINR": {
+      "qty": 9.7,
+      "avg_cost": 85.337857605,
+      "invested": 827.7772187684999,
+      "last_buy_at": "2026-12-28T21:04:21+00:00"
     }
   }
 }

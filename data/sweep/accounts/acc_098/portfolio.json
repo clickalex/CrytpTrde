@@ -1,18 +1,12 @@
 {
-  "cash_inr": 1292.4885417993214,
-  "realized_pnl": -4750.8682520810235,
-  "total_trades": 125,
-  "sell_count": 61,
+  "cash_inr": 788.6304540311781,
+  "realized_pnl": -4818.439895483899,
+  "total_trades": 128,
+  "sell_count": 62,
   "gross_gains": 1446.58,
-  "gross_losses": -6197.47,
-  "total_tds": 1073.64,
+  "gross_losses": -6265.04,
+  "total_tds": 1082.9,
   "holdings": {
-    "BRISEINR": {
-      "qty": 1180547911.0,
-      "avg_cost": 8.4116026995e-07,
-      "invested": 993.0299995056686,
-      "last_buy_at": "2026-12-24T23:45:37+00:00"
-    },
     "CHRINR": {
       "qty": 984.0,
       "avg_cost": 1.1428122205500002,
@@ -24,6 +18,18 @@
       "avg_cost": 101.782495815,
       "invested": 765.4043685288,
       "last_buy_at": "2026-12-28T02:17:56+00:00"
+    },
+    "RIFINR": {
+      "qty": 206.0,
+      "avg_cost": 3.1236800595000003,
+      "invested": 643.4780922570001,
+      "last_buy_at": "2026-12-28T21:02:23+00:00"
+    },
+    "GASINR": {
+      "qty": 9.1,
+      "avg_cost": 85.337857605,
+      "invested": 776.5745042054999,
+      "last_buy_at": "2026-12-28T21:02:25+00:00"
     }
   }
 }
