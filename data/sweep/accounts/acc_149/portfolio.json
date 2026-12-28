@@ -1,18 +1,12 @@
 {
-  "cash_inr": 1630.181204347592,
-  "realized_pnl": -3073.117805158392,
-  "total_trades": 276,
-  "sell_count": 136,
+  "cash_inr": 1502.5564797134425,
+  "realized_pnl": -3124.867072103892,
+  "total_trades": 280,
+  "sell_count": 138,
   "gross_gains": 4183.75,
-  "gross_losses": -7256.89,
-  "total_tds": 1886.26,
+  "gross_losses": -7308.64,
+  "total_tds": 1899.54,
   "holdings": {
-    "ADAINR": {
-      "qty": 52.2,
-      "avg_cost": 12.544795263000001,
-      "invested": 654.8383127286,
-      "last_buy_at": "2026-12-21T19:23:33+00:00"
-    },
     "BIOINR": {
       "qty": 671.1,
       "avg_cost": 1.2269382625499998,
@@ -25,11 +19,17 @@
       "invested": 1208.35792452375,
       "last_buy_at": "2026-12-26T23:01:18+00:00"
     },
-    "RIFINR": {
-      "qty": 216.0,
-      "avg_cost": 3.351020673,
-      "invested": 723.820465368,
-      "last_buy_at": "2026-12-26T23:01:18+00:00"
+    "ORCAINR": {
+      "qty": 8.85,
+      "avg_cost": 101.78249581499999,
+      "invested": 900.7750879627499,
+      "last_buy_at": "2026-12-28T02:19:28+00:00"
+    },
+    "ARBINR": {
+      "qty": 54.9,
+      "avg_cost": 9.844749914999998,
+      "invested": 540.4767703334999,
+      "last_buy_at": "2026-12-28T02:19:28+00:00"
     }
   }
 }

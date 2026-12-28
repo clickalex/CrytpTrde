@@ -1,10 +1,23 @@
 {
-  "cash_inr": 2842.23943267689,
+  "cash_inr": 1393.7280978563401,
   "realized_pnl": -5430.461993310313,
-  "total_trades": 262,
+  "total_trades": 264,
   "sell_count": 131,
   "gross_gains": 879.55,
   "gross_losses": -6310.04,
   "total_tds": 1727.31,
-  "holdings": {}
+  "holdings": {
+    "ORCAINR": {
+      "qty": 8.37,
+      "avg_cost": 101.782495815,
+      "invested": 851.91948997155,
+      "last_buy_at": "2026-12-28T02:18:21+00:00"
+    },
+    "ARBINR": {
+      "qty": 60.6,
+      "avg_cost": 9.844749914999998,
+      "invested": 596.5918448489999,
+      "last_buy_at": "2026-12-28T02:18:21+00:00"
+    }
+  }
 }

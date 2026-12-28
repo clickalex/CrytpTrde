@@ -1,29 +1,29 @@
 {
-  "cash_inr": 1536.8793329201708,
-  "realized_pnl": -4213.531204017924,
-  "total_trades": 457,
-  "sell_count": 227,
+  "cash_inr": 1447.7192886282696,
+  "realized_pnl": -4230.914928826846,
+  "total_trades": 461,
+  "sell_count": 229,
   "gross_gains": 2882.38,
-  "gross_losses": -7095.93,
-  "total_tds": 2398.77,
+  "gross_losses": -7113.31,
+  "total_tds": 2410.53,
   "holdings": {
-    "APTINR": {
-      "qty": 17.56,
-      "avg_cost": 33.2588301045,
-      "invested": 584.02505663502,
-      "last_buy_at": "2026-12-22T17:09:59+00:00"
-    },
-    "ONEINR": {
-      "qty": 7036.5,
-      "avg_cost": 0.08644952315999999,
-      "invested": 608.3020697153399,
-      "last_buy_at": "2026-12-26T07:35:13+00:00"
-    },
     "BIOINR": {
       "qty": 535.3,
       "avg_cost": 1.2301430641499997,
       "invested": 658.4955822394949,
       "last_buy_at": "2026-12-26T23:01:59+00:00"
+    },
+    "PENGUINR": {
+      "qty": 1996.0,
+      "avg_cost": 0.31658432305500006,
+      "invested": 631.9023088177801,
+      "last_buy_at": "2026-12-28T02:19:54+00:00"
+    },
+    "SHIBINR": {
+      "qty": 2021241.0,
+      "avg_cost": 0.00030695990325,
+      "invested": 620.4399418049333,
+      "last_buy_at": "2026-12-28T02:19:54+00:00"
     }
   }
 }
