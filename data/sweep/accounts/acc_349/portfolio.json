@@ -1,23 +1,17 @@
 {
-  "cash_inr": 529.5856360728018,
-  "realized_pnl": -5057.934758873758,
-  "total_trades": 630,
-  "sell_count": 313,
+  "cash_inr": 525.5622959991205,
+  "realized_pnl": -5076.3025894484235,
+  "total_trades": 632,
+  "sell_count": 314,
   "gross_gains": 4856.78,
-  "gross_losses": -9914.65,
-  "total_tds": 2306.01,
+  "gross_losses": -9933.02,
+  "total_tds": 2311.16,
   "holdings": {
     "NEARINR": {
       "qty": 2.5,
       "avg_cost": 205.42778255999997,
       "invested": 513.5694563999999,
       "last_buy_at": "2026-12-22T17:18:23+00:00"
-    },
-    "BTCINR": {
-      "qty": 0.00011,
-      "avg_cost": 4842674.24575935,
-      "invested": 532.6941670335285,
-      "last_buy_at": "2026-12-26T14:42:14+00:00"
     },
     "SUIINR": {
       "qty": 9.9,
@@ -30,6 +24,12 @@
       "avg_cost": 0.0001814718906,
       "invested": 529.5698193737952,
       "last_buy_at": "2026-12-28T21:15:18+00:00"
+    },
+    "ETHINR": {
+      "qty": 0.0034,
+      "avg_cost": 150941.5484577,
+      "invested": 513.20126475618,
+      "last_buy_at": "2026-12-29T21:21:12+00:00"
     }
   }
 }

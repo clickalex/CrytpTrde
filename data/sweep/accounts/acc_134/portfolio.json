@@ -1,29 +1,23 @@
 {
-  "cash_inr": 3140.0392090014807,
-  "realized_pnl": -3716.6371147329883,
-  "total_trades": 303,
-  "sell_count": 150,
+  "cash_inr": 3612.487909898781,
+  "realized_pnl": -3795.6205979994884,
+  "total_trades": 306,
+  "sell_count": 152,
   "gross_gains": 2405.8,
-  "gross_losses": -6122.4,
-  "total_tds": 1320.27,
+  "gross_losses": -6201.38,
+  "total_tds": 1331.39,
   "holdings": {
-    "ARBINR": {
-      "qty": 56.7,
-      "avg_cost": 9.844749914999998,
-      "invested": 558.1973201804999,
-      "last_buy_at": "2026-12-28T02:19:01+00:00"
-    },
-    "GASINR": {
-      "qty": 7.4,
-      "avg_cost": 85.33785760499998,
-      "invested": 631.5001462769999,
-      "last_buy_at": "2026-12-28T21:04:15+00:00"
-    },
     "ALTINR": {
       "qty": 1704.0,
       "avg_cost": 0.37165683554999995,
       "invested": 633.3032477771999,
       "last_buy_at": "2026-12-29T13:05:30+00:00"
+    },
+    "TRBINR": {
+      "qty": 0.546,
+      "avg_cost": 1148.62092345,
+      "invested": 627.1470242037001,
+      "last_buy_at": "2026-12-29T21:04:05+00:00"
     }
   }
 }
