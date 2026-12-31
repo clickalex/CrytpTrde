@@ -1,10 +1,17 @@
 {
-  "cash_inr": 1601.6623246169163,
+  "cash_inr": 320.39073706095655,
   "realized_pnl": -5671.948805960022,
-  "total_trades": 278,
+  "total_trades": 279,
   "sell_count": 139,
   "gross_gains": 3634.81,
   "gross_losses": -9306.77,
   "total_tds": 2726.41,
-  "holdings": {}
+  "holdings": {
+    "TRUMPINR": {
+      "qty": 17.976,
+      "avg_cost": 71.27679058499999,
+      "invested": 1281.2715875559597,
+      "last_buy_at": "2026-12-31T15:46:48+00:00"
+    }
+  }
 }

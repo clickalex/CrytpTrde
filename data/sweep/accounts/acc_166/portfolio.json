@@ -1,23 +1,29 @@
 {
-  "cash_inr": 3129.3895481086583,
-  "realized_pnl": -3810.0312224039694,
-  "total_trades": 462,
-  "sell_count": 230,
+  "cash_inr": 2618.0072693417474,
+  "realized_pnl": -3832.402529699482,
+  "total_trades": 465,
+  "sell_count": 231,
   "gross_gains": 3132.58,
-  "gross_losses": -6942.59,
-  "total_tds": 1883.4,
+  "gross_losses": -6964.96,
+  "total_tds": 1889.62,
   "holdings": {
-    "ONEINR": {
-      "qty": 7445.1,
-      "avg_cost": 0.08644952316,
-      "invested": 643.625344878516,
-      "last_buy_at": "2026-12-26T07:35:18+00:00"
-    },
     "XRPINR": {
       "qty": 7.1,
       "avg_cost": 75.15860652299999,
       "invested": 533.6261063132999,
       "last_buy_at": "2026-12-28T21:05:52+00:00"
+    },
+    "TRUMPINR": {
+      "qty": 8.78,
+      "avg_cost": 71.276790585,
+      "invested": 625.8102213363,
+      "last_buy_at": "2026-12-31T15:43:36+00:00"
+    },
+    "ONDOINR": {
+      "qty": 37.3,
+      "avg_cost": 13.421108200499999,
+      "invested": 500.6073358786499,
+      "last_buy_at": "2026-12-31T15:43:36+00:00"
     }
   }
 }
