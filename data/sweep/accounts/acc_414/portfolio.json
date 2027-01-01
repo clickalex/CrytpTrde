@@ -1,18 +1,12 @@
 {
-  "cash_inr": 2067.6940484392826,
-  "realized_pnl": -3946.0621163180763,
-  "total_trades": 680,
-  "sell_count": 338,
+  "cash_inr": 2067.5685343170326,
+  "realized_pnl": -3948.922571813226,
+  "total_trades": 682,
+  "sell_count": 339,
   "gross_gains": 4966.27,
-  "gross_losses": -8912.27,
-  "total_tds": 1915.1,
+  "gross_losses": -8915.13,
+  "total_tds": 1920.32,
   "holdings": {
-    "TRXINR": {
-      "qty": 18.7,
-      "avg_cost": 28.065048511500002,
-      "invested": 524.81640716505,
-      "last_buy_at": "2026-12-24T19:28:26+00:00"
-    },
     "TOSHIINR": {
       "qty": 80195.0,
       "avg_cost": 0.0064606797255,
@@ -30,6 +24,12 @@
       "avg_cost": 0.3566042830349999,
       "invested": 516.7196061177149,
       "last_buy_at": "2026-12-31T16:01:02+00:00"
+    },
+    "DOGEINR": {
+      "qty": 113.0,
+      "avg_cost": 4.573952933549999,
+      "invested": 516.85668149115,
+      "last_buy_at": "2027-01-01T12:16:18+00:00"
     }
   }
 }
